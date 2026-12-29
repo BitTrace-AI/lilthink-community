@@ -1,0 +1,89 @@
+# BitTrace LilThink
+
+## Small brains. Living worlds.
+
+LilThink is a small, offline AI brain for game characters. Your game gives an NPC choices and reports what happened. LilThink keeps that character’s experience, so yesterday’s sale can change tomorrow’s price, even after the player saves and quits.
+
+**Start with ordinary C#.** The same decision and memory code runs in a standalone program and in our two Unity games. Your game owns the world, rules and rendering. LilThink 1.0.0 ships for Windows x64.
+
+[**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [Downloads and hashes](docs/DOWNLOADS.md)
+
+[**Download the SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64.zip)
+
+Free to try. No sign-up or activation. Review the [SDK terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [checksums and Windows instructions](docs/DOWNLOADS.md) for these unsigned ZIPs.
+
+**Start in Millhaven.** Cora the baker sold bread to every eligible customer yesterday. Today she asks **1p**. With the same stock and goals but no memory of those sales, she would ask **2p**.
+
+[**Play Millhaven**](showcases/millhaven/README.md) · [**Watch Alderwick**](showcases/alderwick/README.md) · [**Try two bakers in C#**](docs/TWO-BAKERS.md)
+
+[![Millhaven on day five. The Bread panel shows Cora’s current price of 1p and fresh quote of 2p.](assets/millhaven.png)](showcases/millhaven/README.md)
+
+Open **Shop prices**, advance two mornings and select **Bread**. Yesterday, all 56 eligible customers bought bread. **Fresh** recalculates one quote without Cora’s experience. Only **Now** is charged. [Follow the flour from mill to bakery →](showcases/millhaven/README.md)
+
+**Quit halfway through a trading day.** [Reopen the bakery in a second process](docs/DECISION-SAVE.md). One refusal before the save and four after it count as five. The baker remembers them even after the game closes.
+
+## One pricing rule. Two different bakers.
+
+Give Mara and Jo identical stalls. Start both at 2p. Report five refusals to Mara and five sales to Jo. Save and reload before opening the next day.
+
+| Baker | Yesterday | Today | Today without memory |
+| --- | --- | --- | --- |
+| Mara | 0 of 5 sold | **1p** | 2p |
+| Jo | 5 of 5 sold | **2p** | 2p |
+
+[Run this small C# example](docs/TWO-BAKERS.md) and change only Jo’s sales. Set her sales to zero and both bakers ask 1p. The example supplies the sales counts. LilThink supplies the quotes. The same code handles both people.
+
+## What you can reuse
+
+A fixed quest price is easy to script. The work adds up when each shopkeeper, courier and resident needs a personal history that survives a save. LilThink gives you tested building blocks for those decisions.
+
+| Your game | LilThink |
+| --- | --- |
+| Set stock, permitted prices and who can actually buy. | [Post a price](docs/DECISION-SESSION.md) and track eligible offers for its owner. |
+| Define routes, close a narrow gate and move the courier. | [Rank eligible routes](docs/WEIGHTED-CHOICES.md) and show where memory affected the score. |
+| Decide who saw an incident and what actions are allowed. | [Choose a response](docs/REACTIONS.md) using traits, experience and [social cues](docs/SOCIAL.md). |
+| Choose which game fields to save and where the file goes. | [Save and reopen one record](docs/DECISION-SAVE.md) with those fields, the tick, open offers and pending decisions. |
+
+**How small?** A core habit uses [four bytes of preference memory](docs/CHARACTERS.md#how-small-is-a-habit) per character per activity. Character state, pending actions, other systems and your world use additional space. LilThink keeps bounded state. Saving a preference does not require a permanent log of every event.
+
+**What can an NPC learn?** A resident can [switch markets after failed visits](docs/LOCKPORT.md) and keep that preference when the parking lot reopens. Your game defines the available actions. This release does not teach a character a new profession or invent a recipe. Experimental acquired skills are outside this SDK.
+
+**Do I need Forge?** Both demos and the SDK examples run locally without an LLM, a trained model or a cloud service. Forge is a separate, optional product. These examples use LilThink’s built-in decisions.
+
+## See a city respond in Alderwick
+
+[![Rio flees after a bad experience and freezes under neutral feedback](assets/alderwick-memory.png)](showcases/alderwick/README.md)
+
+Rio froze the first time a crowd gathered. When it happens again, Rio **flees**. With neutral feedback, Rio **freezes again**. In this comparison 12 of 32 staff changed their response. Feedback changed for the whole group.
+
+[Alderwick](showcases/alderwick/README.md) tracks 100,000 persistent residents and shows a subset in street detail. The incident involves 32 people. The city count measures persistent identities. It gives no frame-rate guarantee.
+
+## One decision API across hosts
+
+| Start here | What you need | What you can verify |
+| --- | --- | --- |
+| [Standalone Shop](docs/STANDALONE.md) | Windows x64, .NET Framework 4.8, C# 8 compiler and PowerShell 7 for the walkthrough | A delivery survives a process restart. No Unity installation is required. |
+| [Two Markets](docs/UNITY.md) | Unity 6.3 LTS Mono on Windows x64 | Two residents form different habits after the same shortage. |
+| [Play the showcases](docs/DOWNLOADS.md) | A Windows x64 PC with compatible graphics | Play the compiled games without installing the Unity editor, a compiler or a shell. |
+
+Both showcases use the same five LilThink runtime files as the SDK. The supported API is C#. Godot, Unreal, IL2CPP, Linux and other targets are unverified. See [where LilThink fits](docs/HOST.md) before planning an integration.
+
+## Try one decision in your game
+
+- **Standalone C#** · [Run Shop](docs/STANDALONE.md) and finish a pending delivery in a second process.
+- **Unity** · [Import Two Markets](docs/UNITY.md) and follow Sarah and Eli through the same shortage.
+- **Coding agent** · [Use these instructions](AGENTS.md) with the prompt below.
+
+> Run the two-baker exercise using the verified SDK. Change only Jo’s sales. Show both quotes with and without memory, then verify a process restart with Shop. Identify which code I could reuse and which rules my game still owns.
+
+[Example source](examples/README.md) · [C# reference](docs/REFERENCE.md) · [All guides](docs/README.md) · [Continue an existing game](docs/GETTING_STARTED.md#continue-an-existing-game)
+
+## Free to develop. Licensed per game.
+
+Private game development is free for teams of any size. Before your first public demo, open test or launch, qualify the title using the group’s prior 12 months of gross revenue and funding. Under $200,000, an Indie title can ship free. Professional costs $995 per title and Studio costs $2,995. Enterprise terms are negotiated. No royalties, seat fees or per-NPC charges.
+
+[Find your tier](TERMS.md) · [License](LICENSE.md) · [Request an invoice or quote](https://bittrace.ai/lilthink/#invoice)
+
+This repository contains documentation, screenshots and two editable examples. The proprietary SDK and players are separate, unsigned downloads. Request a license through the BitTrace website only when your title needs a paid tier. Payment of a Professional or Studio invoice covers that title.
+
+[Release notes](RELEASES.md) · [All guides](docs/README.md) · [Support](SUPPORT.md) · [Report a security concern](SECURITY.md)

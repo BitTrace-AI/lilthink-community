@@ -1,0 +1,33 @@
+# LilThink 1.0.0 for Windows x64
+
+[Community](README.md) · [Downloads and checksums](docs/DOWNLOADS.md) · [Install or upgrade](docs/COMPILED.md)
+
+**1.0.0 · Distribution revision 2** · Windows x64 · [License](LICENSE.md)
+
+The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. This revision updates the packaged terms for direct downloads and website invoicing. The five runtime binaries and both game executables are unchanged from the tested build. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
+
+## First LilThink build
+
+Install `com.bittrace.lilthink@1.0.0`. Both games include the same five compiled runtime files as the SDK. Earlier integrations need the new package, assembly, namespace and type prefixes. [Recompile in a copy](docs/COMPILED.md). Preserve all existing IDs, serialized field names and configuration schema tags. Earlier saves may contain historical display text.
+
+## Choose a starting point
+
+| Download | What to try |
+| --- | --- |
+| [Millhaven Persistence 0.12.1](showcases/millhaven/README.md) | Advance two mornings. Compare Cora’s actual price with her price without sales memory. |
+| [Alderwick 0.8.2](showcases/alderwick/README.md) | Change one relationship, replay the incident and compare learned responses with neutral feedback. |
+| [LilThink 1.0.0 SDK](docs/GETTING_STARTED.md) | Run Shop in two processes or import Two Markets. Then try [two bakers](docs/TWO-BAKERS.md). |
+
+The games keep their own version numbers. Both use LilThink 1.0.0. The SDK includes a compiled managed assembly, four native libraries, XML API documentation, the Unity installation check and editable host samples. The supported developer interface is C#.
+
+## Upgrade in a copy
+
+Keep each game and save set together. Use a fresh extraction and new slots. Back up projects, dependencies and saves. Replace older source imports and adjust assembly references using the [migration guide](docs/COMPILED.md). Do not mix runtime files or copy SDK components out of the games.
+
+[SaveGame and DecisionSave](docs/DECISION-SAVE.md) capture a session, simulation tick and the game fields you declare. Session-only saves still use LDS1. Your host supplies stable IDs, game validation, storage and recovery. Test a restart before adopting an existing save.
+
+## Scope
+
+Windows x64, Unity 6000.3.31f1 Mono and standalone C# 8 on .NET Framework 4.8. The desktop exercises cover repeated decisions and exact continuation. The city tracks 100,000 residents. A local incident involves 32 participants. Rendering and simulation costs depend on your game. Linux and IL2CPP are unqualified for this release.
+
+These unsigned files require a permitted Windows environment. See [first launch](docs/DOWNLOADS.md#windows-first-launch), [troubleshooting](docs/BETA.md) and [support](SUPPORT.md).

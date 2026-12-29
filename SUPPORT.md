@@ -1,0 +1,31 @@
+# LilThink support
+
+[Home](README.md) · [Compatibility](docs/BETA.md) · [Verify your download](docs/DOWNLOADS.md) · [Report a vulnerability](SECURITY.md)
+
+For setup questions use [info@bittrace.ai](mailto:info@bittrace.ai?subject=LilThink%20support). For direct downloads, follow [the download instructions](docs/DOWNLOADS.md). Include the smallest synthetic example that reproduces a problem. Remove credentials, financial details, machine paths and player data.
+
+## Licensing questions
+
+For terms or unusual uses, contact [info@bittrace.ai](mailto:info@bittrace.ai?subject=LilThink%20license). [Request an invoice or Enterprise quote](https://bittrace.ai/lilthink/#invoice). For billing help contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Keep private financial information out of issues.
+
+## First checks
+
+- **Player will not start** — verify the exact archive and extract it completely into its own writable folder. Keep the executable, game data and DLLs together. Follow [Windows first launch](docs/DOWNLOADS.md#windows-first-launch) for an unrecognized app. For a block, stop and report the exact warning and filename privately.
+- **SDK will not load** — confirm Windows x64, the [tested backend and prerequisites](docs/BETA.md) and the inner tarball digest. Try the supplied sample before changing engine settings.
+- **Unexpected decision** — compare actor ID, available options, restrictions, scores, prior outcomes and the actual selection. Separate a blocked option from a lower-ranked one.
+- **Resume differs** — check plan, version, tick and matching host state. Avoid posting twice or reissuing an unfinished trip. Preserve the known-good slot.
+
+## Report a result
+
+~~~text
+Kit or player version and ZIP checksum
+Windows version, backend and tools
+Smallest synthetic scenario and steps
+Expected outcome and observed outcome
+Control run and restart result
+First relevant error with private details removed
+~~~
+
+## Security or package integrity
+
+If a digest differs, the publisher is unexpected or you suspect a vulnerability, stop using the affected file. Follow the [private reporting instructions](SECURITY.md) with the version and a short description. Arrange a secure channel before sharing any sensitive reproduction. Keep security reports out of public issues and discussions.

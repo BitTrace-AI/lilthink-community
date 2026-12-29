@@ -1,0 +1,52 @@
+# LilThink game licensing
+
+[Home](README.md) · [Game terms](docs/legal/Game.md) · [Runtime list](docs/legal/Runtime.md) · [Example rights](docs/legal/Materials.md) · [Showcase players](docs/legal/Players.md)
+
+**Terms 1.0 · 29 December 2026**  
+Download and develop privately for free. By installing or using the SDK you agree to the [game terms](docs/legal/Game.md). No registration or activation is required. Use the SDK and examples to build your own games. The license follows the title across supported platforms and engines. Engine and platform fees are separate.
+
+## What does a game cost?
+
+One fee per title with no royalties, seat charges, installation fees or per-character fees. Public demos, open tests and free releases count. Community tests must be private, unpaid, limited to named invitees and covered by written confidentiality and test terms.
+
+| Tier | Eligibility | One-time fee per game (USD) |
+| --- | --- | ---: |
+| Community | Learning, evaluation and private prototyping at any studio size | Free for development only |
+| Indie | Under $200,000 | Free, including commercial release |
+| Professional | $200,000 to under $2,000,000 | $995 |
+| Studio | $2,000,000 through $10,000,000 inclusive | $2,995 |
+| Enterprise | Over $10,000,000 | Negotiated before release |
+
+**Use the studio’s finances.** Add the studio group's worldwide gross revenue and funding for the 12 months immediately before first public release. Count each receipt once. Free games and paid games use the same thresholds. [Read how funding and group ownership work](docs/legal/Game.md#who-counts-and-when).
+
+**Lock the tier once per game.** Public early access, open betas and public demos count. Qualifying closed tests can stay under Community. Obtain the appropriate title rights before release. Later growth alone does not change the fee for that game. Determine eligibility again for each new title.
+
+## What is included?
+
+- Unlimited developers and characters, all supported platforms, non-standalone expansions for that game and its dedicated game servers.
+- Perpetual distribution of the licensed game with approved runtime components embedded, subject to compliance. Twelve months of SDK updates from first public release. You can keep shipping and patching with covered versions afterward.
+- Your game and original content remain yours. The SDK, runtime and managed integration code remain proprietary. Forge is separate.
+
+## Three examples
+
+| Situation | Result |
+| --- | --- |
+| A solo developer has $80,000 in sales and $30,000 in funding. | Indie. Release commercially for free. Later success alone does not change that game's fee. |
+| A five-person studio has $150,000 in revenue and a $50,000 grant. | Professional. Pay $995 once for the game across supported platforms. |
+| A studio has $2,000,000 in combined receipts and ships a sequel. | Studio. The sequel needs its own $2,995 license. An update to the original game uses its existing license. |
+
+## What can I do with the examples?
+
+Use Route.cs and Checkpoint.cs to learn, change them and build your game on them under the game terms. Keep source within the authorized team. Distribute compiled application code in a licensed title with the approved runtime and notices. The examples remain proprietary. See [schedule B](docs/legal/Materials.md).
+
+## How do I license a game?
+
+**Indie** · Keep a dated record of the title, eligibility calculation, release date and covered version. No order, payment or email is needed.
+
+**Professional and Studio** · [Request a LilThink invoice](https://bittrace.ai/lilthink/#invoice) with the game title, licensee, tier and billing details. BitTrace emails the invoice. Payment grants the license for that game. Keep the paid invoice with your title records and complete payment before release. There is no activation key or second download.
+
+**Enterprise** · [Request a quote](https://bittrace.ai/lilthink/#invoice) and complete the written order before release.
+
+For assistance use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Never send financial records through GitHub.
+
+[Get the SDK](docs/DOWNLOADS.md) · [Full license index](LICENSE.md) · [Ask a licensing question](SUPPORT.md)

@@ -1,0 +1,42 @@
+# Start here with LilThink
+
+Start with the [host boundary](docs/HOST.md). Use [standalone C#](docs/STANDALONE.md) to verify one decision before connecting an engine. Use [Unity](docs/UNITY.md) when the target is Unity Mono. Never claim support for another backend from the C# language alone.
+
+Target `com.bittrace.lilthink@1.0.0` for new Windows x64 integrations. For new save slots, start with [SaveGame and DecisionSave](docs/DECISION-SAVE.md). Preserve existing session-only slots. Test a fresh process, a damaged copy and recovery of the last good record.
+
+Help the developer verify one character decision in their own game. Read [the getting started guide](docs/GETTING_STARTED.md) and [the SDK integration instructions](docs/AGENTS.md). Use only the verified [SDK download](docs/DOWNLOADS.md). This repository contains guides and example source. It cannot substitute for the SDK.
+
+## Install the compiled package
+
+Read the [migration guide](docs/COMPILED.md). Keep the intact 1.0.0 tarball in a Unity project. For standalone C#, reference `BitTrace.LilThink.dll` and keep the four native DLLs beside the host. Never mix versions. The two sample source files belong to the application.
+
+## Before writing code
+
+1. Identify the target, engine and scripting backend. Confirm the user has the approved kit and permission for the intended use. Verify the ZIP and the enclosed SDK. Stop on a mismatch, unsupported target or required signature you cannot verify.
+2. For an existing game, find the installed version, decision owner and save scheme. Preserve assets, dependencies and old slots. Use an isolated copy. Never silently upgrade the SDK or load another build's save.
+3. Ask which event should change a future choice. Keep mandatory rules in the game. If history cannot affect the result, explain why a direct game rule may suffice.
+
+## Prove the smallest useful loop
+
+- **No game yet** — Follow [Shop](docs/STANDALONE.md) in two processes. Run [Route and Checkpoint](examples/README.md).
+- **Unity** — Follow [Two Markets](docs/UNITY.md) in a clean project. Verify the sample before editing the target scene.
+- **Trading or errands** — Start with [one decision session](docs/DECISION-SESSION.md). See [Millhaven](showcases/millhaven/README.md) for eligible offers.
+- **Crowd reactions** — Use [reactions](docs/REACTIONS.md) and [social cues](docs/SOCIAL.md). See [Alderwick](showcases/alderwick/README.md) for the control. Use current SDK signatures.
+
+Use stable IDs, one authority per choice and one simulation thread. Filter illegal actions before execution. Resolve pending work once. Keep unrelated events out of feedback. Save game and LilThink state at the same tick and compare uninterrupted play with a fresh-process restore.
+
+## Demonstrate reuse
+
+For a first evaluation, run [Two bakers](docs/TWO-BAKERS.md) after Checkpoint. Show both opening prices, the restored prices and the fresh quotes. Change only Jo’s completed sales and rerun. Verify a separate process restart using Shop. These are different checks.
+
+For a game integration, identify what a second character can share and what stays personal. Report the game code still required for identity, eligibility, execution, feedback and save coordination. Measure effort only if you have a comparable baseline. Do not equate a preference update with learning a new action. This kit needs no Forge model or acquired-skills extension.
+
+## Hand back evidence
+
+Report versions, command or scene, initial state, legal choices, outcome, next choice, restart result and limits. Include a control that changes one input. Separate measured results from inferences. State what remained in host code. Use [support](SUPPORT.md) for sanitized failures.
+
+## Before handing off a build
+
+Use the [direct downloads and checksums](docs/DOWNLOADS.md). Private development and showcase play need no order, registration or activation. Show the user the relevant [terms](LICENSE.md) before first use. Installation or use signifies agreement. Act only under the user's authority. Never accept on someone else's behalf, post billing details, place an order or publish for them. [Check the title tier](TERMS.md) before release.
+
+The two examples may be modified and used under [schedule B](docs/legal/Materials.md). A public game based on them needs the applicable title license even when the fee is zero. Identify the title, licensee, first public build, covered SDK version, [runtime files and required notices](docs/legal/Runtime.md). Keep financial information, binaries, personal paths, customer saves and credentials out of public issues. Never send restricted files to an external service without permission.
