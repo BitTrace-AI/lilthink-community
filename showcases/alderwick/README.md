@@ -6,6 +6,8 @@ Rio freezes outside Nova. Will hears about it over the staff radio. Take away Wi
 
 **Alderwick 0.8.2** · Windows x64 · Bundled LilThink 1.0.0
 
+After extracting the ZIP, open **START HERE.txt** beside the game for [Windows launch help](../../docs/DOWNLOADS.md#windows-first-launch). Open **PLAY.txt** for a walkthrough.
+
 This standalone Unity game includes LilThink. Get the free [player license](../../docs/legal/Players.md) to play. Developers can [try the decision API without Unity](../../docs/STANDALONE.md).
 
 ## Try it

@@ -6,6 +6,8 @@ Bram has flour. Cora needs it. Neither will accept the other's price. Advance tw
 
 **Millhaven Persistence 0.12.1** · Windows x64 · Bundled LilThink 1.0.0
 
+After extracting the ZIP, open **START HERE.txt** beside the game for [Windows launch help](../../docs/DOWNLOADS.md#windows-first-launch). Open **PLAY.txt** for a walkthrough.
+
 This standalone Unity game includes LilThink. Get the free [player license](../../docs/legal/Players.md) to play. Developers can [try the decision API without Unity](../../docs/STANDALONE.md).
 
 **The decision to watch** is Cora’s day-five bread price. Open **Shop prices**, click **Next dawn** twice and choose **Bread**. Compare **Now 1p** with **Fresh 2p**. Cora already knows how to bake. What changes is the price she asks after yesterday’s sales. The game defines the four price tiers and determines who can buy.

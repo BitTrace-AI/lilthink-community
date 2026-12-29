@@ -2,9 +2,9 @@
 
 [Community](README.md) · [Downloads and checksums](docs/DOWNLOADS.md) · [Install or upgrade](docs/COMPILED.md)
 
-**1.0.0 · Distribution revision 2** · Windows x64 · [License](LICENSE.md)
+**1.0.0 · Distribution revision 3** · Windows x64 · [License](LICENSE.md)
 
-The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. This revision updates the packaged terms for direct downloads and website invoicing. The five runtime binaries and both game executables are unchanged from the tested build. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
+The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK ZIP is unchanged. The five runtime binaries and both game executables are unchanged from the tested build. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
 
 ## First LilThink build
 

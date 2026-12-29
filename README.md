@@ -8,7 +8,7 @@ LilThink is a small, offline AI brain for game characters. Your game gives an NP
 
 [**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [Downloads and hashes](docs/DOWNLOADS.md) · [Community discussions](https://github.com/BitTrace-AI/lilthink-community/discussions)
 
-[**Download the SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64.zip)
+[**Download the SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip)
 
 Free to try. No sign-up or activation. Review the [SDK terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [ZIP checksums](docs/DOWNLOADS.md#verify-before-opening) and [how to run the games on Windows](docs/DOWNLOADS.md#windows-first-launch) for these unsigned ZIPs.
 
