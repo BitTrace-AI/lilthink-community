@@ -6,11 +6,11 @@ LilThink is a small, offline AI brain for game characters. Your game gives an NP
 
 **Start with ordinary C#.** The same decision and memory code runs in a standalone program and in our two Unity games. Your game owns the world, rules and rendering. LilThink 1.0.0 ships for Windows x64.
 
-[**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [Downloads and hashes](docs/DOWNLOADS.md)
+[**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [Downloads and hashes](docs/DOWNLOADS.md) · [Community discussions](https://github.com/BitTrace-AI/lilthink-community/discussions)
 
 [**Download the SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64.zip)
 
-Free to try. No sign-up or activation. Review the [SDK terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [checksums and Windows instructions](docs/DOWNLOADS.md) for these unsigned ZIPs.
+Free to try. No sign-up or activation. Review the [SDK terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [ZIP checksums](docs/DOWNLOADS.md#verify-before-opening) and [how to run the games on Windows](docs/DOWNLOADS.md#windows-first-launch) for these unsigned ZIPs.
 
 **Start in Millhaven.** Cora the baker sold bread to every eligible customer yesterday. Today she asks **1p**. With the same stock and goals but no memory of those sales, she would ask **2p**.
 
@@ -77,6 +77,12 @@ Both showcases use the same five LilThink runtime files as the SDK. The supporte
 > Run the two-baker exercise using the verified SDK. Change only Jo’s sales. Show both quotes with and without memory, then verify a process restart with Shop. Identify which code I could reuse and which rules my game still owns.
 
 [Example source](examples/README.md) · [C# reference](docs/REFERENCE.md) · [All guides](docs/README.md) · [Continue an existing game](docs/GETTING_STARTED.md#continue-an-existing-game)
+
+## What are your characters learning?
+
+[Ask a question](https://github.com/BitTrace-AI/lilthink-community/discussions/categories/q-a) · [Show what you built](https://github.com/BitTrace-AI/lilthink-community/discussions/categories/show-and-tell) · [Suggest an improvement](https://github.com/BitTrace-AI/lilthink-community/discussions/categories/ideas)
+
+Did your shopkeeper change prices after a slow day? Share the choices, what happened and what the character did next. [Search past discussions](https://github.com/BitTrace-AI/lilthink-community/discussions) or [give your coding agent the search guide](SUPPORT.md#search-with-a-coding-agent).
 
 ## Free to develop. Licensed per game.
 

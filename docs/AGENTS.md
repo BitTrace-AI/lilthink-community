@@ -1,6 +1,6 @@
 # Integrate LilThink into this project
 
-[Host responsibilities](HOST.md) · [Start without Unity](STANDALONE.md)
+[Host responsibilities](HOST.md) · [Start without Unity](STANDALONE.md) · [Search community answers](../SUPPORT.md#search-with-a-coding-agent)
 
 Use `com.bittrace.lilthink@1.0.0` and `BitTrace.LilThink`. Recompile older integrations. Keep game IDs, save fields and schema tags unchanged. Never combine DLLs from different builds.
 

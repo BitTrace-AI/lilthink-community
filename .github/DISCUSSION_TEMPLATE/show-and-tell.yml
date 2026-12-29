@@ -1,0 +1,22 @@
+body:
+  - type: markdown
+    attributes:
+      value: "Share only details you can publish. Use synthetic examples. Leave out private code, saves, logs, credentials, personal data and billing details. Report security concerns privately through SECURITY.md."
+  - type: textarea
+    attributes:
+      label: "What did you build?"
+      description: "Describe one character and the decision that matters to the player."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "What changed?"
+      description: "Show what your game controlled, what LilThink chose, and how you checked the result. Say which parts are still untested."
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: "How can someone reproduce it?"
+      description: "Include versions, starting conditions and steps. If you tried a control or a restart, share the result."
+    validations:
+      required: false

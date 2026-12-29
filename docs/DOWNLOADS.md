@@ -40,12 +40,25 @@ Obtain the expected hash from a trusted BitTrace channel. If the source is uncer
 
 ## Windows first launch
 
-1. Once you have verified the ZIP, use **Extract All**. Keep the entire folder together.
-2. For the games, double-click `Alderwick.exe` or `Millhaven.exe` in the extracted folder. For development, open the SDK's `README.md`. There is no SDK setup executable.
-3. Windows may identify the publisher as unknown. Stop if blocked or if you cannot establish provenance. Never change protection settings to launch the files.
-4. Confirm the first screen shows Alderwick's city or Millhaven's shop prices. No elevated permissions or launch scripts are required.
+If the message names **Smart App Control**, [read the Windows 11 guidance below](#smart-app-control-on-windows-11). The **More info** option is for SmartScreen.
 
-**Stop if Windows blocks the file.** A malware alert, Smart App Control block, missing authorization, unexpected elevation request or organization restriction is a different situation. If there is no permitted launch option, contact your administrator or [support](../SUPPORT.md). Leave Defender, SmartScreen, execution policy and other protections enabled. Some systems require signed software and cannot run this release.
+1. Download the **Alderwick** or **Millhaven** ZIP from BitTrace and [verify the ZIP](#verify-before-opening). The SDK and GitHub source ZIPs have no game launcher.
+2. In File Explorer, right-click the ZIP and select **Extract All** → **Extract**. Open the extracted folder. Keep the DLLs and game data beside the executable.
+3. Double-click **Alderwick.exe** or **Millhaven.exe**. With file extensions hidden, choose **Alderwick** or **Millhaven** of type **Application**. Leave `UnityCrashHandler64.exe` alone.
+4. If SmartScreen says **Windows protected your PC** for an unrecognized app, select **More info**. Check the app name. Only if you trust the source, the full ZIP hash matches, and your device policy permits it, select **Run anyway** if offered. This choice does not require changing any system settings.
+5. The game should open directly. Neither game needs administrator access, PowerShell or the Unity editor.
+
+**Stop** if you see a threat alert, unexpected administrator prompt, a different app name, or no permitted launch option. Leave Windows protections enabled and contact [support](../SUPPORT.md) or your administrator. A matching hash verifies the download against a reference. It cannot guarantee safety.
+
+### Smart App Control on Windows 11
+
+Smart App Control has no per-game exception. BitTrace recommends leaving it enabled. A matching SHA-256 alone is insufficient reason to switch it off. If Windows identifies a threat or your device is managed, stop and contact support or your administrator.
+
+On a personal Windows 11 PC, the system-wide control is under **Windows Security → App & browser control → Smart App Control settings**. Check the current mode and Windows warnings first. Recent updates support turning protection back on, but some configurations require a reset or reinstall. Leaving **Evaluation** mode can be irreversible without a reset. If restoration is uncertain, leave the setting alone.
+
+If you own the PC, trust the verified release and choose to accept the system-wide risk, **Off** disables this check for all apps. Open only the verified game. **Return to the same settings immediately afterward, select On and confirm protection is active.** The game may be blocked again. Keep Defender and SmartScreen on. Never change these settings automatically from a game or coding agent.
+
+[Microsoft’s Smart App Control settings](https://support.microsoft.com/en-us/windows/security/windows-security/app-browser-control-in-the-windows-security-app) · [Microsoft’s SmartScreen guidance](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/publish-first-app) · [Smart App Control FAQ](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)
 
 ## After downloading
 
