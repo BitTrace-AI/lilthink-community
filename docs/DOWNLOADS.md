@@ -4,7 +4,7 @@
 
 ## Choose a file
 
-**Windows x64 · unsigned release.** The games are portable. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. For your own game, use the five libraries together from the current SDK ZIP. No installer or administrator access is needed for normal play. For the SDK, use the separate Unity or standalone instructions. This release lists only verified Windows packages. A Linux installation would require a compatible Linux build.
+**Windows x64 · unsigned release.** The games are portable. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. Install all five original SDK libraries for development. Unity IL2CPP embeds the managed code in the game. No installer or administrator access is needed for normal play. For the SDK, use the separate Unity or standalone instructions. This release lists only verified Windows packages. A Linux installation would require a compatible Linux build.
 
 **Shipping your own game?** Read [Signing and shipping](SIGNING.md) for publisher responsibilities and DLL verification.
 
@@ -16,7 +16,7 @@ Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [
 
 | I want to | File | Open after extraction |
 | --- | --- | --- |
-| Build with LilThink | [Download LilThink-1.0.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
+| Build with LilThink | [Download LilThink-1.1.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.1.0/LilThink-1.1.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
 | Explore Bridge News | [Download Bridge-News.html](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) | Open the saved file in a browser. Compare four neighbors across 16 recorded scenarios. See [example permissions](legal/Materials.md). |
 | See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
 | Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |
@@ -26,20 +26,20 @@ Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [
 Compare the entire SHA-256 with the corresponding release value. In Windows PowerShell, from the folder containing your chosen download, run the matching command. This is an optional way to calculate a hash. No shell is needed to launch a player.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LilThink-1.0.0-Win64.zip | Select-Object -ExpandProperty Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LilThink-1.1.0-Win64.zip | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Bridge-News.html | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip | Select-Object -ExpandProperty Hash
 ~~~
 
 ~~~text
-6771AC173643382D4927D70A47EE414E979B9BE22D0E3907401246DD56697E0D  LilThink-1.0.0-Win64.zip
+E4D8525F268059665F2BE106766B5A7EFB99C0F60FCA761ECF8A8032C53603D5  LilThink-1.1.0-Win64.zip
 AA46275412F59A4D7CA99D632A3477C3B42181D92DC9DF9FEC195706052E4A29  Bridge-News.html
 9F2771C2083852933A2BBBBBA3B0DD8A33ADDF0D8E23E411C94464365E49C303  Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip
 768D4C7CDEC3692F62D23BE2DCE9421FEE1AA60399EBE69CDF6BA2E47D5A759A  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip
 ~~~
 
-The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `48517A30930C251507A4382F454D2F433194072D3DB8D79B5617A13998FB3CFC`. The developer guides check it before use.
+The inner SDK `com.bittrace.lilthink-1.1.0.tgz` has a different SHA-256, `AEA92D5AE3F13A0557CFA3971E170B6B33DB4C01E896A198679F597FB8BB6417`. The developer guides check it before use.
 
 Obtain the expected hash from a trusted BitTrace channel. If the source is uncertain or even one digit differs, stop and [request help](../SUPPORT.md). A matching hash confirms file integrity against that reference. It cannot authenticate a publisher or guarantee safety.
 

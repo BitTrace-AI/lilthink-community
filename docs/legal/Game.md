@@ -1,6 +1,6 @@
-# BitTrace LilThink 1.0.0 · Game SDK and runtime terms
+# BitTrace LilThink 1.1.0 · Game SDK and runtime terms
 
-**Terms version 1.0 · 29 December 2026**
+**Terms version 1.1 · 30 December 2026**
 
 [Schedule A · Runtime](Runtime.md) · [Schedule B · Materials](Materials.md) · [Separate player terms](Players.md)
 
@@ -59,7 +59,7 @@ Engine choice does not affect the title fee. Obtain any necessary engine and pla
 
 You may reproduce and distribute the designated runtime in compiled form only as an integrated component of the licensed game, including essential companion libraries installed alongside the executable. You may operate it on servers dedicated to that game. End users may run those copies as part of the game. Publishers, storefronts and hosting contractors may deliver or operate those builds on your behalf without independent rights to LilThink.
 
-Only components explicitly authorized for redistribution in the applicable release's runtime list qualify. This can include designated native libraries and compiled managed bindings. If the list is missing or a component is unclear, obtain written confirmation before shipping. A file's presence in the SDK or a showcase alone grants no distribution right.
+Only components explicitly authorized for redistribution in the applicable release's runtime list qualify. This can include designated native libraries, compiled managed bindings and the integrated IL2CPP code and metadata expressly identified in Schedule A. If the list is missing or a component is unclear, obtain written confirmation before shipping. A file's presence in the SDK or a showcase alone grants no distribution right.
 
 Exclude the SDK archive, editable bindings, editor tools, development files, credentials, test data and debug symbols. Preserve applicable copyright and third-party notices. Set terms for downstream recipients that limit use of proprietary LilThink components to the game, subject to mandatory law. Players may retain legitimate copies. Do not expose LilThink as a reusable SDK, plug-in, general-purpose service or modding toolkit.
 

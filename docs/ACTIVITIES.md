@@ -1,6 +1,6 @@
 # One resident, several habits
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Follow [installation and first choice](UNITY.md) and the [single-trip example](LOCKPORT.md). Keep the installed local archive and native libraries unchanged.
 

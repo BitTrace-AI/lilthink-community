@@ -4,7 +4,7 @@ For game data and decisions in one checkpoint, start with [SaveGame](DECISION-SA
 
 [Guide index](README.md) · [Working example](DECISION-SESSION.md) · [Weighted trace](WEIGHTED-CHOICES.md)
 
-Use `using BitTrace.LilThink;`. Signatures below are for the `1.0.0` C# package. Optional arguments show their defaults. Keep calls on one simulation thread.
+Use `using BitTrace.LilThink;`. Signatures below are for the `1.1.0` C# package. Optional arguments show their defaults. Keep calls on one simulation thread.
 
 ## 1. Declare the plan
 

@@ -1,6 +1,6 @@
 # Stream v1 • one changing population
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 For varied routines on coarse tiers use [Routine streams](BACKGROUND.md) with LST2. The original LST1 workflow below remains supported. Follow the [Unity installation guide](UNITY.md) and keep all native libraries with their package. Use a new slot for LST1. Existing fixed scheduled, dynamic and character APIs retain their formats.
 

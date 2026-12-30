@@ -1,6 +1,6 @@
 # Little Lockport · Will Sarah return to East?
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 **The decisive trip is day 13.** Both markets are available again. Sarah still chooses West after her earlier parking failures.
 

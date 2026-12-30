@@ -1,3 +1,15 @@
+# LilThink 1.1.0 for Windows x64
+
+[Get the SDK](docs/DOWNLOADS.md) · [Unity quickstart](docs/UNITY.md) · [Standalone C#](docs/STANDALONE.md)
+
+**Windows IL2CPP support.** Unity 6.3 LTS developers can now use Mono or IL2CPP. See [the build walkthrough](docs/IL2CPP.md), [Schedule A](docs/legal/Runtime.md) and [signing guide](docs/SIGNING.md). The staged IL2CPP player includes four native LilThink DLLs, converted managed code, matching metadata and three notices. Leave generated C++, loose managed assemblies and development backups out of the player.
+
+The five original runtime libraries match 1.0.0 Distribution 7. The managed assembly version remains 1.0.0.0. Update the complete SDK for the new package version, verification helper and terms. Existing save formats, title tiers and signing responsibilities are unchanged. The two showcase downloads and offline Bridge News replay remain at their original versions.
+
+## Previous release
+
+The following notes describe 1.0.0 only. Retain the terms supplied with that SDK. The IL2CPP instructions above apply to 1.1.0.
+
 # LilThink 1.0.0 for Windows x64
 
 [Community](README.md) · [Downloads and checksums](docs/DOWNLOADS.md) · [Install or upgrade](docs/COMPILED.md)

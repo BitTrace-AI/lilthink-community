@@ -1,6 +1,6 @@
 # Shared scheduled populations
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Use one ScheduledPopulation for a known list of persistent people. One native Live session holds the roster. Each person has independent needs and destination history. No GameObject is required. Keep changing membership such as new arrivals in a separate [dynamic population](POPULATION.md) with distinct identities. Never give a character two brains.
 

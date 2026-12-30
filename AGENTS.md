@@ -1,8 +1,8 @@
 # Start here with LilThink
 
-Start with the [host boundary](docs/HOST.md). Use [standalone C#](docs/STANDALONE.md) to verify one decision before connecting an engine. Use [Unity](docs/UNITY.md) when the target is Unity Mono. Never claim support for another backend from the C# language alone.
+Start with the [host boundary](docs/HOST.md). Use [standalone C#](docs/STANDALONE.md) to verify one decision before connecting an engine. Use [Unity](docs/UNITY.md) when the target is Unity Mono or [Windows IL2CPP](docs/IL2CPP.md). Never claim support for another backend from the C# language alone.
 
-Target `com.bittrace.lilthink@1.0.0` for new Windows x64 integrations. For new save slots, start with [SaveGame and DecisionSave](docs/DECISION-SAVE.md). Preserve existing session-only slots. Test a fresh process, a damaged copy and recovery of the last good record.
+Target `com.bittrace.lilthink@1.1.0` for new Windows x64 integrations. For new save slots, start with [SaveGame and DecisionSave](docs/DECISION-SAVE.md). Preserve existing session-only slots. Test a fresh process, a damaged copy and recovery of the last good record.
 
 Help the developer verify one character decision in their own game. Read [the getting started guide](docs/GETTING_STARTED.md) and [the SDK integration instructions](docs/AGENTS.md). Use only the verified [SDK download](docs/DOWNLOADS.md). This repository contains guides and example source. It cannot substitute for the SDK.
 
@@ -12,7 +12,7 @@ For an integration problem or example, [search Discussions](https://github.com/B
 
 ## Install the compiled package
 
-Read the [migration guide](docs/COMPILED.md). Keep the intact 1.0.0 tarball in a Unity project. For standalone C#, reference `BitTrace.LilThink.dll` and keep the four native DLLs beside the host. Never mix versions. The two sample source files belong to the application.
+Read the [migration guide](docs/COMPILED.md). Keep the intact 1.1.0 tarball in a Unity project. For standalone C#, reference `BitTrace.LilThink.dll` and keep the four native DLLs beside the host. Never mix versions. The two sample source files belong to the application.
 
 ## Before writing code
 

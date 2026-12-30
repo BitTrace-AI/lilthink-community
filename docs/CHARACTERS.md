@@ -1,6 +1,6 @@
 # LilThink Characters v1 • Unity quick start
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 [Install the local package](UNITY.md) once. Use BitTrace.LilThink. The character API owns the existing native planner, destination trips, feedback and checkpoint. Do not open an extra LilThinkWorld or NeedPlanner for the same characters.
 

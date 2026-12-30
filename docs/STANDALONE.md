@@ -14,8 +14,8 @@ Open PowerShell in the extracted SDK folder and run all three blocks in order in
 
 ~~~powershell
 $ErrorActionPreference = 'Stop'
-$archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = '48517A30930C251507A4382F454D2F433194072D3DB8D79B5617A13998FB3CFC'
+$archive = 'com.bittrace.lilthink-1.1.0.tgz'
+$expected = 'AEA92D5AE3F13A0557CFA3971E170B6B33DB4C01E896A198679F597FB8BB6417'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }

@@ -1,6 +1,6 @@
 # LilThink for Unity · trust, warning and assignments
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Use the complete [local package](UNITY.md). [ReactionBank](REACTIONS.md) supplies moods and action memory. [Calendars](CALENDAR.md) supply sleep and eligibility. [Sessions](HISTORY.md) save the game and SDK at one tick.
 

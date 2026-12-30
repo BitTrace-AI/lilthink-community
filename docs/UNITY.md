@@ -6,15 +6,15 @@ To explore how news travels, import **Bridge News** from the same Samples tab. F
 
 [Guide index](README.md) · [Decision sessions](DECISION-SESSION.md) · [Troubleshooting](BETA.md)
 
-**Supported setup** — Unity 6.3 LTS `6000.3.31f1` on Windows x64, with Windows desktop build support and the Mono scripting backend. Start with a working, licensed editor. For a first test use a blank 3D project. The scene only needs an empty GameObject and the Console.
+**Supported setup** — Unity 6.3 LTS `6000.3.31f1` on Windows x64, with Windows desktop build support and either Mono or [IL2CPP](IL2CPP.md). Start with a working, licensed editor. For a first test use a blank 3D project. The scene only needs an empty GameObject and the Console.
 
 ## Install once
 
 1. Close the editor. Open PowerShell 7 in the extracted SDK folder and check the tarball. The expected value is the SHA-256 of the inner SDK, distinct from any ZIP checksum.
 
 ~~~powershell
-$archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = '48517A30930C251507A4382F454D2F433194072D3DB8D79B5617A13998FB3CFC'
+$archive = 'com.bittrace.lilthink-1.1.0.tgz'
+$expected = 'AEA92D5AE3F13A0557CFA3971E170B6B33DB4C01E896A198679F597FB8BB6417'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }
@@ -32,7 +32,7 @@ if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
 ~~~json
 {
   "dependencies": {
-    "com.bittrace.lilthink": "file:../LocalPackages/com.bittrace.lilthink-1.0.0.tgz"
+    "com.bittrace.lilthink": "file:../LocalPackages/com.bittrace.lilthink-1.1.0.tgz"
   }
 }
 ~~~
@@ -63,10 +63,10 @@ Two Markets runs for six days. The shortage lasts from day three through day fiv
 
 ## Move into your game
 
-Use [the decision and save walkthrough](DECISION-SESSION.md) for weighted options or pricing. For a Unity player build, select a Windows x64 build profile, use Mono and include the test scene. Verify the same result in the built player's log. When troubleshooting imports, start with the first compilation error and the [offline notes](BETA.md).
+Use [the decision and save walkthrough](DECISION-SESSION.md) for weighted options or pricing. For a Unity player build, select a Windows x64 build profile, use Mono or IL2CPP and include the test scene. Verify the same result in the built player's log. When troubleshooting imports, start with the first compilation error and the [offline notes](BETA.md).
 
 ## Before distributing your game
 
 [Copy and verify the three required notices](SIGNING.md#2-include-the-required-notices) beside the game before signing. A working build can be missing these files. The SDK includes a manual layout and an optional PowerShell helper.
 
-BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](SIGNING.md).
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign the separately shipped DLLs for your integrated game (five for standalone or Mono, four native DLLs for IL2CPP). [Check the originals and verify your release](SIGNING.md).

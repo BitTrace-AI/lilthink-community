@@ -2,9 +2,11 @@
 
 **Who handles release?** You do, as the developer or publisher responsible for the title. BitTrace supplies an unsigned development kit. LilThink requires no signing certificate. Check your team's trust policy before installation and each distribution channel's rules before release. Arrange any required credentials, signing, testing, submissions and certification for your game. If policy blocks unsigned inputs, stop and consult your release team. Keep security controls enabled.
 
-[Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for an authorized integrated build. Signing the game executable or installer does not sign the DLLs inside it. Signing does not expand your [game license](legal/Game.md), identify BitTrace as the publisher or guarantee storefront acceptance.
+[Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the listed DLLs shipped separately with the game (five for standalone or Mono, four native DLLs for IL2CPP) for an authorized integrated build. Signing the game executable or installer does not sign the DLLs inside it. Signing does not expand your [game license](legal/Game.md), identify BitTrace as the publisher or guarantee storefront acceptance.
 
-## 1. Check the originals
+**IL2CPP** · Use the [IL2CPP player check](IL2CPP.md) instead of the five-file checks below. For IL2CPP, skip the PowerShell examples in sections 1 and 2. Use the linked IL2CPP commands for verification and notice staging. Sections 3 and 4 apply to the four separately shipped native DLLs. Check each signed DLL and the three notice hashes on the final installation. Record final hashes from your signing workflow. The variable $originals below is only used by the five-file workflow.
+
+## 1. Check the originals for standalone or Mono
 
 Verify the SDK against the release checksums and retain an untouched copy. Stage the finished Windows x64 build in a separate directory. For standalone C#, put all five DLLs beside the executable. For Unity Mono, look in the player's data folder under `Managed` and `Plugins/x86_64`.
 
@@ -41,7 +43,7 @@ Stop if the check fails. Restore the matching originals or investigate your buil
 
 ## 2. Include the required notices
 
-Do this for every build you share, including an authorized closed test. Unity and the C# compiler can produce a working game without copying these notices. Use the same verified `com.bittrace.lilthink-1.0.0.tgz` that supplied the libraries. Extract it separately from your game. Standalone users can reuse the `package` directory from the Shop instructions. Unity users can extract a copy of the local tarball in an empty directory with Windows `tar.exe -xzf` followed by the full path to the archive. Leave the installed package intact.
+Do this for every build you share, including an authorized closed test. Unity and the C# compiler can produce a working game without copying these notices. Use the same verified `com.bittrace.lilthink-1.1.0.tgz` that supplied the libraries. Extract it separately from your game. Standalone users can reuse the `package` directory from the Shop instructions. Unity users can extract a copy of the local tarball in an empty directory with Windows `tar.exe -xzf` followed by the full path to the archive. Leave the installed package intact.
 
 **Manual copy.** Beside your game's executable, create the layout below. Copy only the three files shown from the extracted `package` directory, preserving the subfolder and filenames. Compare each copy's SHA-256 with [Schedule A](legal/Runtime.md#required-notices).
 
@@ -53,7 +55,7 @@ Notices/LilThink/package/
     RUST-COPYRIGHT.html
 ```
 
-**PowerShell alternative.** If local policy permits, use PowerShell 7.3 or later and the helper next to this guide in the verified SDK. Use the `$docs` and `$game` paths from step 1. Set `$package` to the extracted folder that contains `Third Party Notices.md`. Run the first command on a fresh staging folder before signing. It checks the five original DLLs, rejects the LilThink editor assembly, copies just the three notices and verifies them. It refuses to overwrite an existing `Notices/LilThink` folder.
+**PowerShell alternative for standalone and Mono.** If local policy permits, use PowerShell 7.3 or later and the helper next to this guide in the verified SDK. Use the `$docs` and `$game` paths from step 1. Set `$package` to the extracted folder that contains `Third Party Notices.md`. Run the first command on a fresh staging folder before signing. It checks the five original DLLs, rejects the LilThink editor assembly, copies just the three notices and verifies them. It refuses to overwrite an existing `Notices/LilThink` folder.
 
 ```powershell
 $package = 'D:\SDK\Extracted\package'

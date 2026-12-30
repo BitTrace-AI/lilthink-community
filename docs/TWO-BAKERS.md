@@ -6,7 +6,7 @@ This exercise uses a session-only checkpoint. To add game fields and a real proc
 
 Mara and Jo both start at 2p. They have the same stock, goals and trade style. Five customers turn Mara down. All five of Jo’s customers buy. After a save and reload, should the bakers still ask the same price?
 
-**Try it before opening Unity.** This is a small C# exercise using the Windows x64 SDK `1.0.0`. It isolates one part of [Millhaven](../showcases/millhaven/README.md). The customer counts are test inputs. The SDK computes both quotes.
+**Try it before opening Unity.** This is a small C# exercise using the Windows x64 SDK `1.1.0`. It isolates one part of [Millhaven](../showcases/millhaven/README.md). The customer counts are test inputs. The SDK computes both quotes.
 
 ## Change a working example
 

@@ -1,6 +1,6 @@
 # LilThink Needs v1 for Unity
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 This optional planner uses the BitTrace.LilThink namespace. Keep the existing named world for destination preferences. Add one NeedPlanner per character. The native planner selects the task, LilThinkActor.Choose selects a legal option within it, and the game executes it. No extra runtime install. Do not also schedule the same activities via Routines or an authored sequence.
 

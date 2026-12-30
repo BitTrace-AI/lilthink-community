@@ -1,6 +1,6 @@
 # Dynamic characters in Unity
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 For a changing population call OpenDynamic once, Arrive on entry and Depart after the last task settles. Get a read-only snapshot with Inspect even if the person is away. Keep using [Characters](CHARACTERS.md) for decisions and outcomes. All earlier fixed and dynamic calls remain available.
 

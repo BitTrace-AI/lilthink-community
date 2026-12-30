@@ -1,6 +1,6 @@
 # Lower-level choices and prices · Decisions v1
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 For new integrations start with [Decision sessions](DECISION-SESSION.md). Use this guide when an existing game manages its own LilThinkWorld and price tickets. Decisions v1 is the lower-level API introduced with 0.18 and included in this SDK. No separate package is required.
 

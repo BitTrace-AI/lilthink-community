@@ -2,10 +2,10 @@
 
 [Home](README.md) · [Game terms](docs/legal/Game.md) · [Runtime list](docs/legal/Runtime.md) · [Example rights](docs/legal/Materials.md) · [Showcase players](docs/legal/Players.md)
 
-**Terms 1.0 · 29 December 2026**  
+**Terms 1.1 · 30 December 2026**  
 Download and develop privately for free. By installing or using the SDK you agree to the [game terms](docs/legal/Game.md). No registration or activation is required. Use the SDK and examples to build your own games. The license follows the title across supported platforms and engines. Engine and platform fees are separate.
 
-BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign the separately shipped DLLs for your integrated game (five for standalone or Mono, four native DLLs for IL2CPP). [Check the originals and verify your release](docs/SIGNING.md).
 
 ## What does a game cost?
 

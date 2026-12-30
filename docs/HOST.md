@@ -20,11 +20,12 @@ For a non-price decision, [Route.cs](../examples/Route.cs) demonstrates an attra
 
 ## Choose your host
 
-| Host | LilThink 1.0.0 status | First step |
+| Host | LilThink 1.1.0 status | First step |
 | --- | --- | --- |
 | Windows x64 standalone C# 8, .NET Framework 4.8 | Tested without installing Unity into the project or loading its runtime | [Run Shop in two processes](STANDALONE.md) |
 | Windows x64 Unity 6.3 LTS, Mono | Tested with 6000.3.31f1 | [Import Two Markets](UNITY.md) |
-| Godot, Unreal, other engines, newer .NET targets, IL2CPP or other operating systems | Unqualified | Check runtime compatibility in isolation before planning a port. No supported integration is supplied. |
+| Windows x64 Unity 6.3 LTS, IL2CPP | Tested with 6000.3.31f1 | [Build and check a player](IL2CPP.md) |
+| Godot, Unreal, other engines, newer .NET targets or other operating systems | Unqualified | Check runtime compatibility in isolation before planning a port. No supported integration is supplied. |
 
 The supported contract is C#. Standalone hosts reference `BitTrace.LilThink.dll` and deploy the four matching x64 libraries beside their executable. The Unity package adds an editor check and samples. Its archive format also carries the standalone files. Use the C# API on one simulation thread. The native exports are implementation details. No public C++ ABI, engine scene, physics system, pathfinder, model download or remote inference is required for the standalone example.
 

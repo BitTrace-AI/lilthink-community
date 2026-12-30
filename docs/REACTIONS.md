@@ -1,6 +1,6 @@
 # LilThink · reactions
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Use the complete local UPM package, including all four Windows x64 plugins. Read [calendars](CALENDAR.md) for duty, sleep and offers and [sessions](HISTORY.md) for persistence. This layer is optional. It does not schedule trips, move people, detect events, dispatch responders, invent observations, harm anyone or override the game's legal choices.
 

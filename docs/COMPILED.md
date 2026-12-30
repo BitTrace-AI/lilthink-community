@@ -1,4 +1,4 @@
-# LilThink 1.0.0 · compiled SDK
+# LilThink 1.1.0 · compiled SDK
 
 [Unity setup](UNITY.md) · [Standalone Shop](STANDALONE.md) · [C# contracts](REFERENCE.md) · [Save and restore](DECISION-SAVE.md)
 
@@ -8,7 +8,7 @@ This Windows x64 package contains one managed library, four native libraries, AP
 
 1. Back up the project, lockfile, package and save slots. Close Unity. Replace the previous dependency using the [local package instructions](UNITY.md). Remove conflicting manual imports from the copy. Never combine old and new native libraries.
 2. Use `using BitTrace.LilThink;`. The managed DLL is auto-referenced for ordinary projects. Remove obsolete runtime assembly and GUID references from the previous package. With Override References enabled, add `BitTrace.LilThink.dll` to Assembly References and keep your other required entries. Do not load two SDK versions in one project.
-3. Reopen Unity. Verify the dependency is `com.bittrace.lilthink@1.0.0` from the intended local file. Run **Tools → BitTrace → LilThink → Verify Installation** and import Two Markets once in a blank test project. In an existing game, verify the old example is absent before importing another copy.
+3. Reopen Unity. Verify the dependency is `com.bittrace.lilthink@1.1.0` from the intended local file. Run **Tools → BitTrace → LilThink → Verify Installation** and import Two Markets once in a blank test project. In an existing game, verify the old example is absent before importing another copy.
 4. Test one interrupted action with an unchanged plan and game schema. Reacquire pending work from the restored session. Compare uninterrupted and restored results. Keep the prior version and original saves until the test passes. No general migration guarantee is made.
 
 ## Distribution
@@ -25,4 +25,4 @@ Keep the game’s IDs, field names, plans and save data unchanged. Internal form
 
 [Copy and verify the three required notices](SIGNING.md#2-include-the-required-notices) beside the game before signing. A working build can be missing these files. The SDK includes a manual layout and an optional PowerShell helper.
 
-BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](SIGNING.md).
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign the separately shipped DLLs for your integrated game (five for standalone or Mono, four native DLLs for IL2CPP). [Check the originals and verify your release](SIGNING.md).

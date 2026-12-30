@@ -8,7 +8,7 @@
 
 [Schedule B](legal/Materials.md) covers the Bridge News C# sample alongside Shop and Two Markets. You can also run the optional HTML replay locally as supplied for evaluation. Its presentation and artwork are separate from the C# sample.
 
-**Unity 6.3 Mono.** Install the [local Unity package](UNITY.md). In Package Manager import **Bridge News**, add the BridgeNews component to an empty GameObject and press Play. The Console prints five checkpoints. Toggle gossip, radio correction, television or skepticism and replay the same morning.
+**Unity 6.3 Mono or IL2CPP.** Install the [local Unity package](UNITY.md). In Package Manager import **Bridge News**, add the BridgeNews component to an empty GameObject and press Play. The Console prints five checkpoints. Toggle gossip, radio correction, television or skepticism and replay the same morning.
 
 **Standalone C#.** After unpacking the tarball as described in the [standalone guide](STANDALONE.md), use the same Windows x64 compiler and five matching DLLs. Compile the single file `package/Samples~/BridgeNews/BridgeNews.cs` beside the libraries with a reference to `BitTrace.LilThink.dll`. Run its executable from that directory.
 

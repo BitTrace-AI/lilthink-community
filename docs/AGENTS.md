@@ -2,15 +2,15 @@
 
 [Host responsibilities](HOST.md) · [Start without Unity](STANDALONE.md) · [Search community answers](../SUPPORT.md#search-with-a-coding-agent)
 
-Use `com.bittrace.lilthink@1.0.0` and `BitTrace.LilThink`. Recompile older integrations. Keep game IDs, save fields and schema tags unchanged. Never combine DLLs from different builds.
+Use `com.bittrace.lilthink@1.1.0` and `BitTrace.LilThink`. Recompile older integrations. Keep game IDs, save fields and schema tags unchanged. Never combine DLLs from different builds.
 
 [Download and verify the SDK](DOWNLOADS.md) first. Run commands from the extracted SDK folder. Use the five matching DLLs from this version.
 
-[Install or migrate the compiled SDK](COMPILED.md) · Windows x64 · Standalone C# or Unity Mono
+[Install or migrate the compiled SDK](COMPILED.md) · Windows x64 · Standalone C# or Unity Mono / IL2CPP
 
 For game data and decisions in one checkpoint, start with [SaveGame](DECISION-SAVE.md).
 
-[Guide index](README.md) · Windows x64 compiled SDK · `com.bittrace.lilthink@1.0.0`
+[Guide index](README.md) · Windows x64 compiled SDK · `com.bittrace.lilthink@1.1.0`
 
 Start with the user's game and its build target. Use the local tarball and the accompanying guides. Preserve existing assets, save slots and package dependencies. Respect the license and keep proprietary SDK inputs within the authorized team.
 

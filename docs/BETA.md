@@ -1,6 +1,6 @@
 # Compatibility · Scope and troubleshooting
 
-[Install or migrate the compiled SDK](COMPILED.md) · Windows x64 · Standalone C# or Unity Mono
+[Install or migrate the compiled SDK](COMPILED.md) · Windows x64 · Standalone C# or Unity Mono / IL2CPP
 
 [Guide index](README.md) · [Unity](UNITY.md) · [Standalone C#](STANDALONE.md) · [C# reference](REFERENCE.md)
 
@@ -8,9 +8,9 @@
 
 | Item | Scope |
 | --- | --- |
-| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.0.0`. Companion documentation revision 9. |
-| Verified targets | Windows x64, Unity 6.3 LTS 6000.3.31f1 Mono and standalone C# 8 with Visual Studio 2022 Build Tools and .NET Framework 4.8. |
-| Other targets | No qualification for IL2CPP, Linux, macOS, mobile, consoles or other engines in this release. The managed session API is C#. |
+| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.1.0`. Companion documentation revision 9. |
+| Verified targets | Windows x64, Unity 6.3 LTS 6000.3.31f1 Mono or IL2CPP and standalone C# 8 with Visual Studio 2022 Build Tools and .NET Framework 4.8. |
+| Other targets | No qualification for Linux, macOS, mobile, consoles or other engines in this release. The managed session API is C#. |
 | Runtime | Local decisions and memory. Use one simulation thread. No model training, hosted inference or remote LilThink service is required. |
 | Game responsibilities | Stable IDs, allowed actions, execution, timing, feedback, presentation and storing the matching game state. |
 | Compatibility | Use SaveGame and DecisionSave for a combined LDG1 record. Keep the matching field schema. Use the same package and original plan to resume an LDS1 decision checkpoint. Other LilThink systems and older game save schemas may have their own formats. Use separate test slots and keep backups. |

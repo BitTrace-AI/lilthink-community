@@ -11,7 +11,7 @@ body:
   - type: input
     attributes:
       label: "Setup"
-      description: "LilThink or game version, platform and host, if known. For example, LilThink 1.0.0 with standalone C# on Windows x64."
+      description: "LilThink or game version, platform and host, if known. For example, LilThink 1.1.0 with standalone C# on Windows x64."
     validations:
       required: false
   - type: textarea

@@ -1,6 +1,6 @@
 # Routine streams
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 For a living town that needs several different activities per day even off screen. This opt-in mode uses [Stream](STREAM.md) membership, batches and feedback with two changes. Each tier has a maximum scheduled gap, and ordinary needs take turns when several are ready. Replace the whole package including the native DLL. Keep old OpenStream saves on ResumeStream. Use a new slot for LST2.
 

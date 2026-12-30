@@ -1,6 +1,6 @@
 # Save game data with a decision session
 
-Windows x64 compiled SDK 1.0.0 · C# 8 · single simulation thread
+Windows x64 compiled SDK 1.1.0 · C# 8 · single simulation thread
 
 For a new local save, describe your game fields **once**. LilThink writes them together with the game tick and the full decision session. You own the save slot and the meaning of game fields. Existing session-only Save and Resume calls still use LDS1.
 

@@ -1,6 +1,6 @@
 # LilThink for Unity · history, interruptions and saves
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Use the supplied package as a local Unity tarball. Start from [activity timelines](LIFECYCLE.md) for Advance, event order, job ownership, groups, host fields and limits. WithHistory opts into LTA2 and extends the fixed-roster API. The base timing callback still gives the normal duration and must stay pure. The host can now revise individual journeys. An ordinary plan keeps LTA1 and all its original semantics.
 
@@ -56,4 +56,4 @@ if(game.Town.HistoryCount(0)>0)
 - town.Cancel(job, homeTicks:3, retry:true) between steps cancels an outbound job at the current tick. The next phase is Returning. The job no longer calls resolve or settled. Positive homeTicks determines the remaining busy period. Postpone requests a normal retry after eligibility and cooldown. With retry:false Abandon clears the retry marker. Neither learns a failure. A retry is a new decision against the current menu. No immediate forced destination or automatic critical-need preemption. Account for any host reservations yourself. Stale, duplicate and foreign jobs are refused.
 - World example: Unity builds legal paths, estimates signal and queue time, and can use Recent records for that same choice and route tag to adjust predicted time. Compare alternatives at a real fork. Keep one chosen tag, call Revise and execute the chosen path. A queue delay is not failed service. Store any required path progress, queue and signal state in the world schema. LilThink supplies the trip clock, personal experience and destination decision. The game owns street legality, cost function, route selection and movement. A selected route alone does not demonstrate learning. Compare identical traffic with and without the history term.
 
-Windows x64 Mono release. No live device, network or Forge model required.
+Windows x64 Mono / IL2CPP release. No live device, network or Forge model required.

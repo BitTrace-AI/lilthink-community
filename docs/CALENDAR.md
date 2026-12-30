@@ -1,6 +1,6 @@
 # LilThink for Unity · individual calendars
 
-[Guide index](README.md) · LilThink 1.0.0 · Windows x64 Mono
+[Guide index](README.md) · LilThink 1.1.0 · Windows x64 Mono / IL2CPP
 
 Use the complete local tarball. See [history and session saves](HISTORY.md) and [timed jobs](LIFECYCLE.md). This extension works with one fixed roster and the existing native plugin. Configure dayTicks as 1440 × ticks per simulated minute. Use a fresh LTA3 slot. No wall clock, daylight saving, network or background time progression.
 
@@ -44,4 +44,4 @@ if(!queued||game.World[0]!=1||!town.Calendar(1).Asleep)
 - A game can first record a witnessed event, find an idle on-duty responder in the same district, then offer that responder a call to the affected venue. Use the actual arrival to end the incident. No witness, dispatch or incident outcome is supplied by the SDK. Use different rule names for patrons and responders even if the venue labels match. Bind location by activity **and** label.
 - LTA3 saves bind the ordered schedule, rules and roster, and include outstanding event and shift state. History depth three with four activities costs 120 bytes per actor, plus 32 bytes per calendar row and one shared digest. Capture copies these columns into reusable buffers. The game payload still allows 16 MiB. The session validates a new world before replacing the old one. Reacquire all references after loading.
 
-Windows x64 Mono release. The normal timeline contracts remain available without WithCalendar.
+Windows x64 Mono / IL2CPP release. The normal timeline contracts remain available without WithCalendar.

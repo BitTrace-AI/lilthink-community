@@ -2,11 +2,11 @@
 
 [Community home](../README.md) · [Start or continue](GETTING_STARTED.md) · [Choose a download](DOWNLOADS.md) · [Example source](../examples/README.md) · [Licensing](../TERMS.md)
 
-[Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md)
+[Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md) · [Windows IL2CPP](IL2CPP.md)
 
-**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 9
+**LilThink 1.1.0** · Windows x64 · SDK `1.1.0` · Guide revision 10
 
-[Signing and shipping a Windows game](SIGNING.md) · Verify the five DLLs, retain notices and check publisher responsibilities.
+[Signing and shipping a Windows game](SIGNING.md) · Verify the runtime files for your backend, retain notices and check publisher responsibilities.
 
 Start with [Millhaven’s baker](../showcases/millhaven/README.md). See how yesterday’s customers affect today’s price, then [give two sellers different histories](TWO-BAKERS.md) in a small C# program. Your game supplies choices, constraints and outcomes. LilThink keeps bounded personal state that you can save with the world.
 
@@ -40,6 +40,6 @@ A game can use different systems for different activities. Give each decision on
 
 ## Before you build
 
-[Install or upgrade the compiled SDK](COMPILED.md). The outer guides describe the `com.bittrace.lilthink-1.0.0.tgz`. Use the version in `SHA256SUMS.txt`. Keep the tarball intact, including its notices. These examples need no trained model, hosted inference or external package registry.
+[Install or upgrade the compiled SDK](COMPILED.md). The outer guides describe the `com.bittrace.lilthink-1.1.0.tgz`. Use the version in `SHA256SUMS.txt`. Keep the tarball intact, including its notices. These examples need no trained model, hosted inference or external package registry.
 
 Read [release scope, troubleshooting and feedback](BETA.md) for tested configurations, security warnings, save compatibility and what to include in an issue report.
