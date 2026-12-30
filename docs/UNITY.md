@@ -14,7 +14,7 @@ To explore how news travels, import **Bridge News** from the same Samples tab. F
 
 ~~~powershell
 $archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = 'F6B97769CE57B50E4FBBAFABB04EBF2FA0616115633E86B002ECADB49FA1BD0F'
+$expected = '2F836E9F8F193731841602DCE6B84EE8AB31E35C152A9051EB59D533F4243BDE'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }
@@ -64,5 +64,7 @@ From days three through five, east is sold out. Sarah only learns about a failed
 Use [the decision and save walkthrough](DECISION-SESSION.md) for weighted options or pricing. For a Unity player build, select a Windows x64 build profile, use Mono and include the test scene. Verify the same result in the built player's log. When troubleshooting imports, start with the first compilation error and the [offline notes](BETA.md).
 
 ## Before distributing your game
+
+[Copy and verify the three required notices](SIGNING.md#2-include-the-required-notices) beside the game before signing. A working build can be missing these files. The SDK includes a manual layout and an optional PowerShell helper.
 
 BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](SIGNING.md).

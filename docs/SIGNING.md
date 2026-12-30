@@ -39,11 +39,40 @@ $originals | Select-Object Path, Hash
 
 Stop if the check fails. Restore the matching originals or investigate your build pipeline. A hash match checks file contents against the supplied schedule. Verify the source of the schedule separately.
 
-## 2. Sign only if needed
+## 2. Include the required notices
+
+Do this for every build you share, including an authorized closed test. Unity and the C# compiler can produce a working game without copying these notices. Use the same verified `com.bittrace.lilthink-1.0.0.tgz` that supplied the libraries. Extract it separately from your game. Standalone users can reuse the `package` directory from the Shop instructions. Unity users can extract a copy of the local tarball in an empty directory with Windows `tar.exe -xzf` followed by the full path to the archive. Leave the installed package intact.
+
+**Manual copy.** Beside your game's executable, create the layout below. Copy only the three files shown from the extracted `package` directory, preserving the subfolder and filenames. Compare each copy's SHA-256 with [Schedule A](legal/Runtime.md#required-notices).
+
+```text
+Notices/LilThink/package/
+  Third Party Notices.md
+  Documentation~/
+    THIRD-PARTY.txt
+    RUST-COPYRIGHT.html
+```
+
+**PowerShell alternative.** If local policy permits, use PowerShell 7.3 or later and the helper next to this guide in the verified SDK. Use the `$docs` and `$game` paths from step 1. Set `$package` to the extracted folder that contains `Third Party Notices.md`. Run the first command on a fresh staging folder before signing. It checks the five original DLLs, rejects the LilThink editor assembly, copies just the three notices and verifies them. It refuses to overwrite an existing `Notices/LilThink` folder.
+
+```powershell
+$package = 'D:\SDK\Extracted\package'
+& "$docs\Stage-LilThinkNotices.ps1" -GameRoot $game -PackageRoot $package -StageNotices
+```
+
+To check a staged unsigned build without writing files, use the following command. After signing, use the signature checks below and compare the three notice hashes with Schedule A separately.
+
+```powershell
+& "$docs\Stage-LilThinkNotices.ps1" -GameRoot $game
+```
+
+Inspect the final installer or game archive. Include the notices in the installed game and keep links between them intact. Exclude this helper, the SDK archive, sample source, editor files and debug data. Check engine and other third-party requirements separately.
+
+## 3. Sign only if needed
 
 Follow your release process under your own signing identity. Keep private keys in your signing system. Never send them to BitTrace or include them in the build. Only Authenticode signatures, timestamps and their necessary file metadata may change. Do not patch or strip the DLLs, change .NET assembly identity or remove notices. Keep unsigned copies byte-for-byte identical.
 
-## 3. Verify the final build
+## 4. Verify the final build
 
 For each DLL you signed, check the signature and expected publisher. For example, with Windows SDK [SignTool](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool) on your path, substitute the final file path below.
 

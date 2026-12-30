@@ -4,7 +4,7 @@
 
 **1.0.0 · Windows x64 SDK and separate showcases** · [License](LICENSE.md)
 
-The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. The SDK has a new checksum. The two r3 player checksums are unchanged. Use the [current checksums](docs/DOWNLOADS.md).
+The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r4.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. The SDK includes instructions and an optional PowerShell helper for packaging notices. Both game ZIPs have updated support contacts. The game binaries are unchanged. Use the [current checksums](docs/DOWNLOADS.md).
 
 BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
 

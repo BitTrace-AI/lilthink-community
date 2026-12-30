@@ -18,8 +18,8 @@ Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [
 | --- | --- | --- |
 | Build with LilThink | [Download LilThink-1.0.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
 | Explore Bridge News | [Download Bridge-News.html](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) | Open the saved file in a browser. Compare four neighbors across 16 recorded scenarios. See [example permissions](legal/Materials.md). |
-| See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
-| Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |
+| See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
+| Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |
 
 ## Verify before opening
 
@@ -28,18 +28,18 @@ Compare the entire SHA-256 with the corresponding release value. In Windows Powe
 ~~~powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\LilThink-1.0.0-Win64.zip | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Bridge-News.html | Select-Object -ExpandProperty Hash
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip | Select-Object -ExpandProperty Hash
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip | Select-Object -ExpandProperty Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip | Select-Object -ExpandProperty Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip | Select-Object -ExpandProperty Hash
 ~~~
 
 ~~~text
-5200E8FDCC532AE27DCF8EF81355E113730301C5BB2DAAD4866A1CB66002E1A4  LilThink-1.0.0-Win64.zip
-088F041513EE7D1ACA0F0DCEBBE8C5CC6B79B05F74065865C202A55D0130ADED  Bridge-News.html
-64A378194A56BD58B76ADFE5EE53787A32BACA3D35FB1EB383CD3EA8054A4B6C  Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip
-9044539E1153606A1BF798FB050D33BA6C62CF506C7744CCD7F61BD9108382B0  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip
+75002881CE5E9671F6070BBF1007115CF6D7F1958B8F6D95081B471E8B9B4F27  LilThink-1.0.0-Win64.zip
+84F66883FF4C42259D5F030BD1A291DA8BE60392264179E36BD44545CF558A7E  Bridge-News.html
+9F2771C2083852933A2BBBBBA3B0DD8A33ADDF0D8E23E411C94464365E49C303  Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip
+768D4C7CDEC3692F62D23BE2DCE9421FEE1AA60399EBE69CDF6BA2E47D5A759A  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip
 ~~~
 
-The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `F6B97769CE57B50E4FBBAFABB04EBF2FA0616115633E86B002ECADB49FA1BD0F`. The developer guides check it before use.
+The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `2F836E9F8F193731841602DCE6B84EE8AB31E35C152A9051EB59D533F4243BDE`. The developer guides check it before use.
 
 Obtain the expected hash from a trusted BitTrace channel. If the source is uncertain or even one digit differs, stop and [request help](../SUPPORT.md). A matching hash confirms file integrity against that reference. It cannot authenticate a publisher or guarantee safety.
 

@@ -49,6 +49,6 @@ Under the game terms, you may adapt the Community examples Route.cs and Checkpoi
 
 **Enterprise** · [Request a quote](https://bittrace.ai/lilthink/#invoice) and complete the written order before release.
 
-For assistance use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Never send financial records through GitHub.
+For billing help, invoice corrections or later SDK update inquiries, use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Never send financial records through GitHub.
 
 [Get the SDK](docs/DOWNLOADS.md) · [Full license index](LICENSE.md) · [Ask a licensing question](SUPPORT.md)

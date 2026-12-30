@@ -8,7 +8,7 @@
 
 | Item | Scope |
 | --- | --- |
-| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.0.0`. Companion documentation revision 7. |
+| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.0.0`. Companion documentation revision 8. |
 | Verified targets | Windows x64, Unity 6.3 LTS 6000.3.31f1 Mono and standalone C# 8 with Visual Studio 2022 Build Tools and .NET Framework 4.8. |
 | Other targets | No qualification for IL2CPP, Linux, macOS, mobile, consoles or other engines in this release. The managed session API is C#. |
 | Runtime | Local decisions and memory. Use one simulation thread. No model training, hosted inference or remote LilThink service is required. |
@@ -40,6 +40,6 @@ On the tested editor, `UPM_NO_REGISTRY` and `UPM_LOG_FILE` did not reliably cont
 
 ## Report a problem privately
 
-Contact [BitTrace](mailto:info@bittrace.ai?subject=LilThink%20support). Include the SDK version and tarball SHA-256, OS, editor or compiler version, scripting backend and the smallest reproduction you can share. State the expected and observed result and the first relevant error. For a decision, include the actor alias, tick, allowed flags, scores, shortlist, selected action, eventual feedback and whether the result survived restart.
+Contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20support). Include the SDK version and tarball SHA-256, OS, editor or compiler version, scripting backend and the smallest reproduction you can share. State the expected and observed result and the first relevant error. For a decision, include the actor alias, tick, allowed flags, scores, shortlist, selected action, eventual feedback and whether the result survived restart.
 
 Use synthetic identifiers. Remove personal paths, credentials and proprietary game data. Keep production saves and full logs private unless you have approval to provide them.

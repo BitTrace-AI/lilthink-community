@@ -41,11 +41,11 @@ If you need help, prepare a short draft using [the result outline](#report-a-res
 
 ## Direct support
 
-For setup questions use [info@bittrace.ai](mailto:info@bittrace.ai?subject=LilThink%20support). For direct downloads, follow [the download instructions](docs/DOWNLOADS.md). Include the smallest synthetic example that reproduces a problem. Remove credentials, financial details, machine paths and player data.
+For setup questions use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20support). For direct downloads, follow [the download instructions](docs/DOWNLOADS.md). Include the smallest synthetic example that reproduces a problem. Remove credentials, financial details, machine paths and player data.
 
 ## Licensing questions
 
-For terms or unusual uses, contact [info@bittrace.ai](mailto:info@bittrace.ai?subject=LilThink%20license). [Request an invoice or Enterprise quote](https://bittrace.ai/lilthink/#invoice). For billing help contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Keep private financial information out of issues.
+For terms or unusual uses, contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20license). [Request an invoice or Enterprise quote](https://bittrace.ai/lilthink/#invoice). For billing help contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Keep private financial information out of issues.
 
 ## First checks
 

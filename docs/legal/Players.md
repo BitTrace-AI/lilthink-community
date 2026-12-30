@@ -17,7 +17,7 @@ BitTrace and its licensors retain ownership. Use the Unity runtime, Mono, LilThi
 
 ## Installation, support and duration
 
-These Windows builds are unsigned. Verify the supplied SHA-256 against BitTrace's release record, follow device policy and back up saves. No updates, support level, performance or save compatibility across versions are promised. For support or written notice use [info@bittrace.ai](mailto:info@bittrace.ai). If you contact BitTrace, it may use your supplied address for notices. Do not send personal data or saves in a public report.
+These Windows builds are unsigned. Verify the supplied SHA-256 against BitTrace's release record, follow device policy and back up saves. No updates, support level, performance or save compatibility across versions are promised. For support use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20support). Send formal written notices to [info@bittrace.ai](mailto:info@bittrace.ai). If you contact BitTrace, it may use your supplied address for notices. Do not send personal data or saves in a public report.
 
 You may end use at any time. BitTrace may terminate for material breach uncured 30 days after written notice or suspend access to contain an unauthorized disclosure. On termination, stop use and remove the game and backups. You retain your original material. Ownership, liability limits and dispute provisions survive.
 

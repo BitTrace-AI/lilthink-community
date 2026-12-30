@@ -15,7 +15,7 @@ Open PowerShell in the extracted SDK folder and run all three blocks in order in
 ~~~powershell
 $ErrorActionPreference = 'Stop'
 $archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = 'F6B97769CE57B50E4FBBAFABB04EBF2FA0616115633E86B002ECADB49FA1BD0F'
+$expected = '2F836E9F8F193731841602DCE6B84EE8AB31E35C152A9051EB59D533F4243BDE'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }
@@ -75,5 +75,7 @@ The first run records five unsuccessful offers and a cart bound for Fair. It wri
 Keep this PowerShell session open to run the [route trace](WEIGHTED-CHOICES.md). For a missing DLL or a checkpoint error see [troubleshooting](BETA.md).
 
 ## Before distributing your game
+
+[Copy and verify the three required notices](SIGNING.md#2-include-the-required-notices) beside the game before signing. A working build can be missing these files. The SDK includes a manual layout and an optional PowerShell helper.
 
 BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](SIGNING.md).
