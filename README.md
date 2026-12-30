@@ -52,6 +52,16 @@ A fixed quest price is easy to script. The work adds up when each shopkeeper, co
 
 **Do I need Forge?** Both demos and the SDK examples run locally without an LLM, a trained model or a cloud service. Forge is a separate, optional product. These examples use LilThink’s built-in decisions.
 
+## Family ties and player choices
+
+Imagine you bring the miller’s runaway horse home. His sister Mara runs the bakery. What does she say when you walk in?
+
+- **She hasn’t heard.** “The usual?”
+- **She’s heard a rumor.** “Was that you chasing a horse down Market Street?”
+- **Her brother told her himself.** “Take a loaf for the road. Thanks for helping my brother.”
+
+Your game keeps the family tree and player history. Use [gossip and trust](docs/NEWS.md) to track what Mara has heard and how much she believes. Turn that knowledge into [weighted choices](docs/WEIGHTED-CHOICES.md) such as greeting you, asking a question or offering a gift. LilThink selects an allowed response. Your game supplies the words and hands over the bread.
+
 ## See a city respond in Alderwick
 
 [![Rio flees after a bad experience and freezes under neutral feedback](assets/alderwick-memory.png)](showcases/alderwick/README.md)

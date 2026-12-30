@@ -31,6 +31,14 @@ Read the [migration guide](docs/COMPILED.md). Keep the intact 1.1.0 tarball in a
 
 Use stable IDs, one authority per choice and one simulation thread. Filter illegal actions before execution. Resolve pending work once. Keep unrelated events out of feedback. Save game and LilThink state at the same tick and compare uninterrupted play with a fresh-process restore.
 
+## Personalize an NPC’s response to the player
+
+For [Mara and the miller](README.md#family-ties-and-player-choices), keep family ties, player actions and dialogue in the game. Ask how Mara learned about the horse. Only give her [reports](docs/NEWS.md) she received. A family tie alone gives her no knowledge of the event.
+
+Map her local evidence to [weighted choices](docs/WEIGHTED-CHOICES.md) such as `Greet`, `Ask` and `OfferLoaf`. Block the gift when there’s no bread. Let the game play the chosen line and apply any inventory change. Cancel previews so they teach no lesson.
+
+Replay the same visit with and without her brother’s report. Compare the scores and response, then check that an empty shelf rules out the gift.
+
 ## Demonstrate reuse
 
 For a first evaluation, run [Two bakers](docs/TWO-BAKERS.md) after Checkpoint. Show both opening prices, the restored prices and the fresh quotes. Change only Jo’s completed sales and rerun. Verify a separate process restart using Shop. These are different checks.
