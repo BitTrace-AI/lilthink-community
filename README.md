@@ -63,10 +63,11 @@ Rio froze the first time a crowd gathered. When it happens again, Rio **flees**.
 | Start here | What you need | What you can verify |
 | --- | --- | --- |
 | [Standalone Shop](docs/STANDALONE.md) | Windows x64, .NET Framework 4.8, C# 8 compiler and PowerShell 7 for the walkthrough | A delivery survives a process restart. No Unity installation is required. |
+| [Bridge News](docs/NEWS.md) | Standalone C# or Unity 6.3 LTS Mono on Windows x64 | Follow one bridge closure through gossip, radio and two TV stations. Compare who changes route when the correction arrives. |
 | [Two Markets](docs/UNITY.md) | Unity 6.3 LTS Mono on Windows x64 | Two residents form different habits after the same shortage. |
 | [Play the showcases](docs/DOWNLOADS.md) | A Windows x64 PC with compatible graphics | Play the compiled games without installing the Unity editor, a compiler or a shell. |
 
-Both showcases use the same five LilThink runtime files as the SDK. The supported API is C#. Godot, Unreal, IL2CPP, Linux and other targets are unverified. See [where LilThink fits](docs/HOST.md) before planning an integration.
+The showcases are self-contained. Use the five matching files from the SDK for your own integration. The supported API is C#. Godot, Unreal, IL2CPP, Linux and other targets are unverified. See [where LilThink fits](docs/HOST.md) before planning an integration.
 
 ## Try one decision in your game
 

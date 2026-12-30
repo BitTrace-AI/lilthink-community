@@ -1,5 +1,7 @@
 # Unity quickstart · Two Markets
 
+To explore how news travels, import **Bridge News** from the same Samples tab. Follow the [Bridge News guide](NEWS.md) for the scene setup and expected results. See [Schedule B](legal/Materials.md) for example permissions.
+
 [Download and verify the SDK](DOWNLOADS.md) first. Run commands from the extracted SDK folder. [Upgrading a project](COMPILED.md) requires all five matching DLLs.
 
 [Guide index](README.md) · [Decision sessions](DECISION-SESSION.md) · [Troubleshooting](BETA.md)

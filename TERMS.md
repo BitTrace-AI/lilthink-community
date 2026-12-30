@@ -37,7 +37,7 @@ One fee per title with no royalties, seat charges, installation fees or per-char
 
 ## What can I do with the examples?
 
-Use Route.cs and Checkpoint.cs to learn, change them and build your game on them under the game terms. Keep source within the authorized team. Distribute compiled application code in a licensed title with the approved runtime and notices. The examples remain proprietary. See [schedule B](docs/legal/Materials.md).
+Under the game terms, you may adapt the Community examples Route.cs and Checkpoint.cs and the SDK samples Shop, Two Markets and [Bridge News](docs/NEWS.md) for your game. The optional Bridge News HTML replay is for local evaluation as supplied. Its artwork and branding are separate from the sample code. Keep source within the authorized team. Distribute compiled application code in a licensed title with the approved runtime and notices. The examples remain proprietary. See [schedule B](docs/legal/Materials.md).
 
 ## How do I license a game?
 

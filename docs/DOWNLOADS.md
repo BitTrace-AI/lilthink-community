@@ -8,7 +8,7 @@
 
 ## Download directly
 
-No account, email request, invoice or activation is required. Choose a ZIP below. The repository's source archive contains guides and examples only.
+No account, email request, invoice or activation is required. Choose a ZIP below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the SDK ZIP for Bridge News and all development work.
 
 Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [example rights](legal/Materials.md) before installing or using the SDK. Read the [free player license](legal/Players.md) before playing. By installing or using the applicable software you agree to its terms. If you disagree or lack authority, do not use it.
 

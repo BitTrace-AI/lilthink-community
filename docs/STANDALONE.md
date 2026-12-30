@@ -36,7 +36,7 @@ If the compiler is installed elsewhere, assign its full path to `$csc` and confi
 
 ## 2. Extract and compile
 
-This is a separate working copy. The SDK file used by Unity stays intact. The actual Shop source is `package/Samples~/Shop/Shop.cs`. Only Two Markets appears in Unity's sample list.
+This is a separate working copy. The SDK file used by Unity stays intact. The actual Shop source is `package/Samples~/Shop/Shop.cs`. Unity's sample list includes Two Markets and Bridge News.
 
 ~~~powershell
 $work = New-Item -ItemType Directory -Path ("Shop-" + [guid]::NewGuid().ToString('N'))

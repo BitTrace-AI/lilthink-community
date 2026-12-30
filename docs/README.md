@@ -4,7 +4,7 @@
 
 [Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md)
 
-**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 4
+**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 5
 
 Start with [Millhaven’s baker](../showcases/millhaven/README.md). See how yesterday’s customers affect today’s price, then [give two sellers different histories](TWO-BAKERS.md) in a small C# program. Your game supplies choices, constraints and outcomes. LilThink keeps bounded personal state that you can save with the world.
 
@@ -21,7 +21,7 @@ The examples run offline without Forge or an LLM. NPCs adapt within the actions 
 | Add decisions to my game | [Decision sessions](DECISION-SESSION.md) · [C# reference](REFERENCE.md) | A pending trip and a partly filled order resume together. |
 | Understand a surprising choice | [Trace a delivery](WEIGHTED-CHOICES.md) | See every option, a hard restriction, scores with and without memory, and the final choice. |
 
-**Which example is where?** Only **Two Markets** appears in Unity Package Manager. **Shop** ships inside the same tarball at `package/Samples~/Shop/Shop.cs`. The route and checkpoint walkthroughs are copyable examples in this guide.
+**Which example is where?** **Two Markets** and [Bridge News](NEWS.md) appear in Unity Package Manager. **Shop** ships inside the same tarball at `package/Samples~/Shop/Shop.cs`. The route and checkpoint walkthroughs are copyable examples in this guide.
 
 ## Choose the smallest integration that fits
 

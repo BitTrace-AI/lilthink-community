@@ -26,7 +26,7 @@ Read the game license and runtime schedule before shipping. Retain `package/Thir
 | Compiler missing or language version rejected | Follow [Roslyn discovery](STANDALONE.md). Check `& $csc /version` and the installed .NET Framework reference assemblies. A legacy `csc.exe` can be first on PATH. |
 | Missing DLL or wrong architecture | Use x64. For Shop, keep all four native DLLs beside the executable and `BitTrace.LilThink.dll`. For Unity, let the local package manage the plugins. Check for obsolete manual copies. |
 | No LilThink editor menu | Read the first Console error. Verify the tarball path relative to Packages and the assembly reference. Wait for import and script compilation. |
-| Shop missing from Package Manager | Only Two Markets is registered there. Extract a separate copy of the tarball and use `package/Samples~/Shop/Shop.cs` with the [standalone commands](STANDALONE.md). |
+| Shop missing from Package Manager | Two Markets and Bridge News are registered there. Extract a separate copy of the tarball and use `package/Samples~/Shop/Shop.cs` with the [standalone commands](STANDALONE.md). |
 | A legal option is absent from `Available` | In weighted decisions, only the top eligible scores reach the final choice. Log the [full host menu](WEIGHTED-CHOICES.md). |
 | No adaptation | Keep the same session and actor ID. Check that actual outcomes reach `Complete` or `Record`. Advance to a new period for price feedback. A favorite can stay unchanged after a lesson. |
 | Duplicate or stale work | Resolve each issued trip once. Skip feedback on a skipped trip. After loading, retrieve `Pending` and the current posting again. A new posting retires the old one. |

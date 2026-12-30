@@ -1,11 +1,14 @@
 # BitTrace LilThink · Schedule B · Materials and examples
 
-**Version 1.0 · 29 December 2026**  
+**Version 1.0 · Revision 2 · 29 December 2026**
+
 Copyright © 2026 BitTrace, Inc. All rights reserved except as expressly granted.
 
 ## Public Community materials
 
 When BitTrace publishes these materials, you may read, download and keep working copies of the published guides and inspect the example source to evaluate integration. You may use coding assistants to read the published guides and examples for that purpose. Keep all notices intact. You may link to the official materials. Rights to view and fork on GitHub remain governed by GitHub's applicable terms. No SDK entitlement arises from a repository visit, fork or clone.
+
+If BitTrace supplies the optional Bridge News replay (`Bridge-News.html`), you may open and run it locally as supplied for evaluation. The sample code permission below covers the Bridge News C# file. It does not grant permission to republish the replay or reuse its artwork or branding.
 
 ## Use in a game
 
@@ -14,7 +17,7 @@ After an authorized person accepts the [game terms](Game.md), the permissions be
 | Material | What you may do |
 | --- | --- |
 | Community `examples/Route.cs` and `examples/Checkpoint.cs` | Run, copy, change and use them as starting points for your own game. The same permission covers identical excerpts in the guides. |
-| Sample application code in `package/Samples~/Shop/Shop.cs` and `package/Samples~/TwoMarkets/TwoMarkets.cs` and integration snippets in the guides | Copy, modify, test and compile into your game. You may adapt setup commands for internal builds. |
+| Sample application code in `package/Samples~/Shop/Shop.cs`, `package/Samples~/TwoMarkets/TwoMarkets.cs` and `package/Samples~/BridgeNews/BridgeNews.cs` (Bridge News), plus integration snippets in the guides | Copy, modify, test and compile into your game. You may adapt setup commands for internal builds. |
 | Editor verification and installation helpers | Use internally to develop and verify integration. Keep them out of game builds. |
 | Runtime libraries | Include only the files and notices specified in [schedule A](Runtime.md) under the conditions there. |
 | Artwork, screenshots, marks and showcase game assets | View as supplied. Obtain written permission before reuse in products or marketing. The [player license](Players.md) governs playing the showcases. |

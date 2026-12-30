@@ -2,7 +2,7 @@
 
 [Unity setup](UNITY.md) · [Standalone Shop](STANDALONE.md) · [C# contracts](REFERENCE.md) · [Save and restore](DECISION-SAVE.md)
 
-This Windows x64 package contains one managed library, four native libraries, API documentation, one editor installer check and two editable application samples. The supported integration surface is C#. Keep the tarball intact in Unity. Standalone clients reference `BitTrace.LilThink.dll` and keep all four native libraries next to it. No runtime compilation, training or network service is needed.
+This Windows x64 package contains one managed library, four native libraries, API documentation, one editor installer check and three editable application samples. The supported integration surface is C#. Keep the tarball intact in Unity. Standalone clients reference `BitTrace.LilThink.dll` and keep all four native libraries next to it. No runtime compilation, training or network service is needed.
 
 ## Migrate in a copy
 

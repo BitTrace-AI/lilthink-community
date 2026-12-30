@@ -17,6 +17,7 @@ Read [where LilThink fits](HOST.md). Start with [Shop in standalone C#](STANDALO
 | See a character respond | Open [Alderwick](../showcases/alderwick/README.md) | Toggle trust and observe Help versus Watch. |
 | See an economy respond | Open [Millhaven](../showcases/millhaven/README.md) | See the stalled flour deal recover, then compare Fresh with Now. |
 | Try C# without Unity | [Compile Shop](STANDALONE.md) | The second process finishes the first process's delivery. |
+| Explore different sources of news | [Run Bridge News](NEWS.md) | A correction changes two routes. One neighbor checks the sign and learns which source to trust. |
 | Try Unity | [Install the local tarball](UNITY.md) and import Two Markets | Two residents react differently after different outcomes. |
 
 For either developer path, first [verify and extract the SDK ZIP](DOWNLOADS.md). Run SDK guide commands in its extracted folder, where the tarball and checksum files sit together. The repository's docs folder contains reading copies only.

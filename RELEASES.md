@@ -2,13 +2,13 @@
 
 [Community](README.md) · [Downloads and checksums](docs/DOWNLOADS.md) · [Install or upgrade](docs/COMPILED.md)
 
-**1.0.0 · Distribution revision 3** · Windows x64 · [License](LICENSE.md)
+**1.0.0 · Windows x64 SDK and separate showcases** · [License](LICENSE.md)
 
-The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK ZIP is unchanged. The five runtime binaries and both game executables are unchanged from the tested build. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
+The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
 
 ## First LilThink build
 
-Install `com.bittrace.lilthink@1.0.0`. Both games include the same five compiled runtime files as the SDK. Earlier integrations need the new package, assembly, namespace and type prefixes. [Recompile in a copy](docs/COMPILED.md). Preserve all existing IDs, serialized field names and configuration schema tags. Earlier saves may contain historical display text.
+Install `com.bittrace.lilthink@1.0.0`. Each game includes its own runtime. Use matching libraries from the SDK for development. Earlier integrations need the new package, assembly, namespace and type prefixes. [Recompile in a copy](docs/COMPILED.md). Preserve all existing IDs, serialized field names and configuration schema tags. Earlier saves may contain historical display text.
 
 ## Choose a starting point
 
@@ -16,7 +16,7 @@ Install `com.bittrace.lilthink@1.0.0`. Both games include the same five compiled
 | --- | --- |
 | [Millhaven Persistence 0.12.1](showcases/millhaven/README.md) | Advance two mornings. Compare Cora’s actual price with her price without sales memory. |
 | [Alderwick 0.8.2](showcases/alderwick/README.md) | Change one relationship, replay the incident and compare learned responses with neutral feedback. |
-| [LilThink 1.0.0 SDK](docs/GETTING_STARTED.md) | Run Shop in two processes or import Two Markets. Then try [two bakers](docs/TWO-BAKERS.md). |
+| [LilThink 1.0.0 SDK](docs/GETTING_STARTED.md) | Run Shop in two processes, import Two Markets or try [Bridge News](docs/NEWS.md). Then try [two bakers](docs/TWO-BAKERS.md). |
 
 The games keep their own version numbers. Both use LilThink 1.0.0. The SDK includes a compiled managed assembly, four native libraries, XML API documentation, the Unity installation check and editable host samples. The supported developer interface is C#.
 
