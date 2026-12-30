@@ -8,7 +8,7 @@
 
 | Item | Scope |
 | --- | --- |
-| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.0.0`. Companion documentation revision 4. |
+| Identity | BitTrace LilThink compiled SDK. Package `com.bittrace.lilthink@1.0.0`. Companion documentation revision 7. |
 | Verified targets | Windows x64, Unity 6.3 LTS 6000.3.31f1 Mono and standalone C# 8 with Visual Studio 2022 Build Tools and .NET Framework 4.8. |
 | Other targets | No qualification for IL2CPP, Linux, macOS, mobile, consoles or other engines in this release. The managed session API is C#. |
 | Runtime | Local decisions and memory. Use one simulation thread. No model training, hosted inference or remote LilThink service is required. |

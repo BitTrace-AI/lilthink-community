@@ -20,3 +20,7 @@ This SDK is proprietary. Use the game license and runtime schedule supplied with
 Work on a copy with backed-up saves. Remove the previous package and its manual DLL imports before installing `com.bittrace.lilthink`. Replace the previous namespace and assembly reference with `BitTrace.LilThink`. Change the old product prefix on SDK types to `LilThink`, for example `LilThinkWorld`, `LilThinkSetup` and `LilThinkDecisionSession`. Recompile all callers. Reimport samples on a clean scene. Never install both packages together, even when both say 1.0.0.
 
 Keep the game’s IDs, field names, plans and save data unchanged. Internal format tags are retained. Test a backup in a separate slot before migrating a project. The new assembly is not a binary drop-in for older hosts. Roll back using the complete previous package and project copy if validation fails.
+
+## Before distributing your game
+
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](SIGNING.md).

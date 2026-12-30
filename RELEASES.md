@@ -6,6 +6,8 @@
 
 The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. The SDK has a new checksum. The two r3 player checksums are unchanged. Use the [current checksums](docs/DOWNLOADS.md).
 
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
+
 ## Bridge News
 
 [Get the offline replay](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) or [run the sample](docs/NEWS.md) in C# or Unity. Watch a false report spread and see which listeners hear the correction. The replay is for local evaluation. [Schedule B](docs/legal/Materials.md) covers the C# sample.

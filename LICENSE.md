@@ -11,4 +11,6 @@ By installing or using the SDK or adapting the examples you agree to the [game l
 - [Schedule B · Documentation, samples and artwork](docs/legal/Materials.md)
 - [Separate showcase player license](docs/legal/Players.md)
 
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
+
 The agreement and schedules govern over the [pricing summary](TERMS.md). Each third-party license governs the materials it covers. No right to represent BitTrace, imply endorsement or publish the SDK itself is granted. [Request a paid title license](https://bittrace.ai/lilthink/#invoice) · [Other uses](SUPPORT.md).

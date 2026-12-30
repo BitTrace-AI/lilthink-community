@@ -6,6 +6,8 @@
 
 **Windows x64 · unsigned release.** The games are portable. No installer or administrator access is needed for normal play. For the SDK, use the separate Unity or standalone instructions. This release lists only verified Windows packages. A Linux installation would require a compatible Linux build.
 
+**Shipping your own game?** Read [Signing and shipping](SIGNING.md) for publisher responsibilities and DLL verification.
+
 ## Download directly
 
 No account, email request, invoice or activation is required. Choose a ZIP or the offline HTML replay below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the SDK ZIP for Bridge News and all development work.
@@ -31,13 +33,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilTh
 ~~~
 
 ~~~text
-F1959A3010AC91F3871C7C09FB5733DBAB5E7FE962F5F90F322607D842DA4D58  LilThink-1.0.0-Win64.zip
-B5AE528C56235F7894885FE51953725315FFD64DA65C58BB5DEE131BC640B5EA  Bridge-News.html
+5200E8FDCC532AE27DCF8EF81355E113730301C5BB2DAAD4866A1CB66002E1A4  LilThink-1.0.0-Win64.zip
+088F041513EE7D1ACA0F0DCEBBE8C5CC6B79B05F74065865C202A55D0130ADED  Bridge-News.html
 64A378194A56BD58B76ADFE5EE53787A32BACA3D35FB1EB383CD3EA8054A4B6C  Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip
 9044539E1153606A1BF798FB050D33BA6C62CF506C7744CCD7F61BD9108382B0  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip
 ~~~
 
-The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `98045E1B7CB79B9C36B42AC9A3B57E3F13A377E460C1D8B6DFEAEF47A4808410`. The developer guides check it before use.
+The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `F6B97769CE57B50E4FBBAFABB04EBF2FA0616115633E86B002ECADB49FA1BD0F`. The developer guides check it before use.
 
 Obtain the expected hash from a trusted BitTrace channel. If the source is uncertain or even one digit differs, stop and [request help](../SUPPORT.md). A matching hash confirms file integrity against that reference. It cannot authenticate a publisher or guarantee safety.
 

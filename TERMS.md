@@ -5,6 +5,8 @@
 **Terms 1.0 · 29 December 2026**  
 Download and develop privately for free. By installing or using the SDK you agree to the [game terms](docs/legal/Game.md). No registration or activation is required. Use the SDK and examples to build your own games. The license follows the title across supported platforms and engines. Engine and platform fees are separate.
 
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
+
 ## What does a game cost?
 
 One fee per title with no royalties, seat charges, installation fees or per-character fees. Public demos, open tests and free releases count. Community tests must be private, unpaid, limited to named invitees and covered by written confidentiality and test terms.
