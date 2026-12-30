@@ -25,6 +25,12 @@ Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [
 | See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
 | Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |
 
+## Legacy SDK archive
+
+The [Windows 1.0.0 SDK archive](https://github.com/BitTrace-AI/lilthink-community/releases/tag/v1.0.0) is for reproducing older builds. Keep its original [terms](https://github.com/BitTrace-AI/lilthink-community/blob/v1.0.0/LICENSE.md) and [checksums](https://github.com/BitTrace-AI/lilthink-community/blob/v1.0.0/SHA256SUMS.txt) with that version. For a new integration, choose Windows 1.1.0 for Unity or .NET Framework, or [1.2.0 for Linux, Godot and .NET 10](portable/README.md).
+
+The three demo links above still use the original 1.0.0 release location. They work independently of the SDK.
+
 ## Verify before opening
 
 Compare the entire SHA-256 with the corresponding release value. In Windows PowerShell, from the folder containing your chosen download, run the matching command. This is an optional way to calculate a hash. No shell is needed to launch a player.
