@@ -8,9 +8,11 @@ Use **StreamingPopulation** for people who can arrive, leave, return or switch s
 
 ## Working example
 
-Use BitTrace.LilThink, System.IO and System.Threading.Tasks. Pass a [CharacterProfile](CHARACTERS.md) like Starport Needs.json with growth or calendar needs, each with 2–4 destinations. Local-only tasks, numeric fact terms, interrupting decisions and shadow comparison use the older character API. The stream supports a shared menu narrowed per person.
+Use BitTrace.LilThink, System.IO and System.Threading.Tasks. Each growth or calendar need has 2–4 destinations. The stream supports a shared menu narrowed per person. Use the character API for local-only tasks, numeric fact terms, interrupting decisions or shadow comparison. This example creates a new save path in your temporary folder. Use a writable location for game saves. Compile [ExampleProfiles.cs](EXAMPLE-PROFILES.md) with this example.
 
 ```csharp
+var profile = ExampleProfiles.Markets();
+var path = System.IO.Path.Combine(System.IO.Path.GetTempPath(), System.Guid.NewGuid().ToString("N") + ".bin");
 var setup = new CharacterSetup("Relay",profile,seed:903); // no setup.Actor calls
 int[] intervals = {30,600,3600}; // level 0 most detailed
 using var pop = setup.OpenStream(100000,intervals);

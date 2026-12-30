@@ -14,7 +14,7 @@ To explore how news travels, import **Bridge News** from the same Samples tab. F
 
 ~~~powershell
 $archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = '2F836E9F8F193731841602DCE6B84EE8AB31E35C152A9051EB59D533F4243BDE'
+$expected = '7069A662EA4B9242361FF5A62FEF4C4E7117C0D5F9D76D65FB5C1F80CC96AD82'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }
@@ -56,6 +56,8 @@ This smoke check runs its own short timeline. The six-day sample below starts fr
 3. Read the day-six line. Expect `Favorites west 3/5 / east 4/5` for Sarah and Eli respectively.
 
 From days three through five, east is sold out. Sarah only learns about a failed visit at checkout. Eli sees the sign before leaving, so the game offers west alone. The script also saves and restores unfinished trips on day four in the same process. [Shop](STANDALONE.md) demonstrates an actual process restart.
+
+Two Markets runs for six days. The shortage lasts from day three through day five.
 
 **Small edit** — in the imported sample copy, change `day <= 5` to `day <= 4` in the shortage condition. Run from the start. On day five Eli should see both stores open. In the edited run Eli finishes at east 5/5. Restore the edit after the test. The quoted day-six favorites refer to the original run.
 

@@ -19,14 +19,14 @@ One fee per title with no royalties, seat charges, installation fees or per-char
 | Studio | $2,000,000 through $10,000,000 inclusive | $2,995 |
 | Enterprise | Over $10,000,000 | Negotiated before release |
 
-**Use the studio’s finances.** Add the studio group's worldwide gross revenue and funding for the 12 months immediately before first public release. Count each receipt once. Free games and paid games use the same thresholds. [Read how funding and group ownership work](docs/legal/Game.md#who-counts-and-when).
+**Use the studio’s finances.** Use your group’s worldwide gross revenue plus qualifying funding for the 12 months before the first release containing LilThink or covered example code. Public demos, open tests and early access count. If your game already shipped, use the first release that includes either. Count each receipt once. Free games and paid games use the same thresholds. [Read how funding and group ownership work](docs/legal/Game.md#who-counts-and-when).
 
 **Lock the tier once per game.** Public early access, open betas and public demos count. Qualifying closed tests can stay under Community. Obtain the appropriate title rights before release. Later growth alone does not change the fee for that game. Determine eligibility again for each new title.
 
 ## What is included?
 
 - Unlimited developers and characters, all supported platforms, non-standalone expansions for that game and its dedicated game servers.
-- Perpetual distribution of the licensed game with approved runtime components embedded, subject to compliance. Twelve months of SDK updates from first public release. You can keep shipping and patching with covered versions afterward.
+- Perpetual distribution of the licensed game with approved runtime components embedded, subject to compliance. The 12 months of included SDK updates start with that first release containing LilThink or covered example code. You can keep shipping and patching with covered versions afterward.
 - Your game and original content remain yours. The SDK, runtime and managed integration code remain proprietary. Forge is separate.
 
 ## Three examples

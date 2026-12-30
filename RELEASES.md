@@ -8,6 +8,10 @@ The SDK runs without an engine through its standalone C# interface. The Unity in
 
 BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the five listed DLLs for your integrated game. [Check the originals and verify your release](docs/SIGNING.md).
 
+## Guide updates
+
+[Town news](docs/NEWS.md#state-and-compatibility) explains when to store a separate synchronized news snapshot. Use the [working profiles](docs/EXAMPLE-PROFILES.md) for the four advanced guides. Two Markets has a shortage on days 3–5 of its six-day run. Shop counts five eligible shoppers who declined. The SDK runtime files and r4 games are unchanged.
+
 ## Bridge News
 
 [Get the offline replay](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) or [run the sample](docs/NEWS.md) in C# or Unity. Watch a false report spread and see which listeners hear the correction. The replay is for local evaluation. [Schedule B](docs/legal/Materials.md) covers the C# sample.

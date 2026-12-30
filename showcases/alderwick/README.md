@@ -4,7 +4,7 @@
 
 Rio freezes outside Nova. Will hears about it over the staff radio. Take away Will's trust in Rio and ask the same question again.
 
-**Alderwick 0.8.2** · Windows x64 · Bundled LilThink 1.0.0
+**Alderwick 0.8.2** · Windows x64 · Earlier self-contained LilThink 1.0.0 build
 
 After extracting the ZIP, open **START HERE.txt** beside the game for [Windows launch help](../../docs/DOWNLOADS.md#windows-first-launch). Open **PLAY.txt** for a walkthrough.
 

@@ -4,13 +4,13 @@
 
 Bram has flour. Cora needs it. Neither will accept the other's price. Advance two mornings to see what happens to the village's bread supply.
 
-**Millhaven Persistence 0.12.1** · Windows x64 · Bundled LilThink 1.0.0
+**Millhaven Persistence 0.12.1** · Windows x64 · Earlier self-contained LilThink 1.0.0 build
 
 After extracting the ZIP, open **START HERE.txt** beside the game for [Windows launch help](../../docs/DOWNLOADS.md#windows-first-launch). Open **PLAY.txt** for a walkthrough.
 
 This standalone Unity game includes LilThink. Get the free [player license](../../docs/legal/Players.md) to play. Developers can [try the decision API without Unity](../../docs/STANDALONE.md).
 
-**The decision to watch** is Cora’s day-five bread price. Open **Shop prices**, click **Next dawn** twice and choose **Bread**. Compare **Now 1p** with **Fresh 2p**. Cora already knows how to bake. What changes is the price she asks after yesterday’s sales. The game defines the four price tiers and determines who can buy.
+**The decision to watch** is Cora’s day-five bread price. Open **Shop prices**. Choose **Next dawn** once to see the new flour prices, then choose **Next dawn** again and select **Bread**. Compare **Now 1p** with **Fresh 2p**. Cora already knows how to bake. What changes is the price she asks after yesterday’s sales. The game defines the four price tiers and determines who can buy.
 
 ## Try it
 
@@ -28,7 +28,7 @@ Extract the complete ZIP into its own writable folder. Open `Millhaven.exe`. Sta
 
 ## Read the comparison
 
-**Now** is the owner's price. **Fresh** recalculates the same quote with the same inputs and no personal experience. Cora's 2p versus 1p is a comparison at one moment. The village has only one actual trading history. **Filled** starts over at dawn, so 0/0 means no eligible offer yet. Look under **Yesterday** for the completed period.
+**Now** is the owner's price. **Fresh** calculates a comparison using the same inputs without sales experience. It leaves the existing memory intact. Cora's 2p versus 1p is a comparison at one moment. The village has only one actual trading history. **Filled** starts over at dawn, so 0/0 means no eligible offer yet. Look under **Yesterday** for the completed period.
 
 ![Cora's bread price with and without memory on day five](../../assets/millhaven.png)
 

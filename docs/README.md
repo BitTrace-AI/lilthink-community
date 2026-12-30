@@ -4,7 +4,7 @@
 
 [Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md)
 
-**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 8
+**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 9
 
 [Signing and shipping a Windows game](SIGNING.md) · Verify the five DLLs, retain notices and check publisher responsibilities.
 

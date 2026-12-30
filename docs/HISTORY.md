@@ -6,9 +6,10 @@ Use the supplied package as a local Unity tarball. Start from [activity timeline
 
 ## Small integration
 
-Use BitTrace.LilThink. The supplied three-need profile has Food, Shift and Tea. Example with a one-column world, an interruption and a validated restore follows.
+Use BitTrace.LilThink. This example uses Food, Shift and Tea in a one-column world with an interruption and a validated restore. Compile [ExampleProfiles.cs](EXAMPLE-PROFILES.md) with this example.
 
 ```csharp
+var profile = ExampleProfiles.Town();
 var setup = new CharacterSetup("Market", profile, seed:903);
 var plan = new ActivityPlan(setup, "Market-v2", new[]{"Ada","Pip"}, 4,
     new[]{12}, 0, (i,need,place)=>new ActivityTiming(3,2,3)).WithHistory(3);

@@ -6,9 +6,10 @@ For a living town that needs several different activities per day even off scree
 
 ## Start here
 
-Use BitTrace.LilThink and System.IO. Supply a [character profile](CHARACTERS.md) with a 900-tick day and three destination needs. For example Food, Shift and Tea can grow with different initial pressures and use cooldowns 330, 420 and 490. Each needs two or more legal choices in its definition. Give the game enough time for services, travel, and retries.
+Use BitTrace.LilThink and System.IO. This example uses a 900-tick day and three destination needs. Each has at least two legal choices. Allow time for services, travel and retries. Compile [ExampleProfiles.cs](EXAMPLE-PROFILES.md) with this example.
 
 ```csharp
+var profile = ExampleProfiles.Town();
 var setup = new CharacterSetup("Port", profile, seed:903);
 int[] intervals = {150,190,1250};
 const int capacity=100000, reviews=4;

@@ -6,9 +6,10 @@ Use one ScheduledPopulation for a known list of persistent people. One native Li
 
 ## Wire it up
 
-Install via the supplied AGENTS.md. Use BitTrace.LilThink and a [CharacterProfile](CHARACTERS.md) with growth or calendar needs, each with 2–4 destinations. The Starport Needs.json works unchanged. No local-only actions, fact inputs, comparison shadow or interrupts on this path. One shared CharacterMenu per call. Variants control initial need spread. The following code belongs on the game timeline thread. Run setup once at a loading boundary.
+Use BitTrace.LilThink and a character profile with growth or calendar needs, each with 2–4 destinations. No local-only actions, numeric fact inputs, comparison shadow or interrupts on this path. The example uses one shared CharacterMenu per call. Run setup once at a loading boundary on the game timeline thread. Compile [ExampleProfiles.cs](EXAMPLE-PROFILES.md) with this example.
 
 ```csharp
+var profile = ExampleProfiles.Markets();
 var setup = new CharacterSetup("Relay", profile, seed:903);
 for(int i=0;i<100000;i++)
     setup.Actor("P"+i.ToString("D6",System.Globalization.CultureInfo.InvariantCulture), i);

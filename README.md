@@ -4,7 +4,7 @@
 
 LilThink is a small, offline AI brain for game characters. Your game gives an NPC choices and reports what happened. LilThink keeps that character’s experience, so yesterday’s sale can change tomorrow’s price, even after the player saves and quits.
 
-**Start with ordinary C#.** The same decision and memory code runs in a standalone program and in our two Unity games. Your game owns the world, rules and rendering. LilThink 1.0.0 ships for Windows x64.
+**Start with ordinary C#.** The SDK supports standalone C# and Unity Mono on Windows x64. Your game owns the world, rules and rendering. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. For your own game, use the five libraries together from the current SDK ZIP.
 
 [**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [Downloads and hashes](docs/DOWNLOADS.md) · [Community discussions](https://github.com/BitTrace-AI/lilthink-community/discussions)
 
@@ -87,7 +87,7 @@ Did your shopkeeper change prices after a slow day? Share the choices, what happ
 
 ## Free to develop. Licensed per game.
 
-Private game development is free for teams of any size. Before your first public demo, open test or launch, qualify the title using the group’s prior 12 months of gross revenue and funding. Under $200,000, an Indie title can ship free. Professional costs $995 per title and Studio costs $2,995. Enterprise terms are negotiated. No royalties, seat fees or per-NPC charges.
+Private game development is free for teams of any size. Use your group’s worldwide gross revenue plus qualifying funding for the 12 months before the first release containing LilThink or covered example code. Public demos, open tests and early access count. If your game already shipped, use the first release that includes either. Under $200,000, an Indie title can ship free. Professional costs $995 per title and Studio costs $2,995. Enterprise terms are negotiated. No royalties, seat fees or per-NPC charges.
 
 [Find your tier](TERMS.md) · [License](LICENSE.md) · [Request an invoice or quote](https://bittrace.ai/lilthink/#invoice)
 

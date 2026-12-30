@@ -76,4 +76,4 @@ The fixture compresses travel to one frame. The host supplies a three-day refill
 3. Save world bytes and game state together. Include the host clock, actor, purpose, destination, in-flight progress and world changes. The example keeps these in memory. For a process restart, create the same setup and use `setup.Open(snapshot: savedBytes)` before starting another task. Retrieve `Pending("groceries")` and match the game’s saved destination. A null result means no outstanding trip. Reject inconsistent saves before swapping worlds.
 4. Drop callbacks from the old timeline. A second completion or a callback on the old trip after Restore is rejected. Keep one outstanding trip per actor and activity. Dispose the world on unload. Use trusted local saves and preserve the old file if bindings differ.
 
-For another check, import **Two Markets** from Package Manager. That sample uses a six-day stock shortage. Its day numbers differ from the parking example.
+For another check, import **Two Markets** from Package Manager. Two Markets runs for six days. The shortage lasts from day three through day five. Its day numbers differ from the parking example.
