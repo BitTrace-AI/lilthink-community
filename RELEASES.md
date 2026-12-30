@@ -4,7 +4,11 @@
 
 **1.0.0 · Windows x64 SDK and separate showcases** · [License](LICENSE.md)
 
-The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. Earlier checksums do not identify these downloads. Use the [current checksums](docs/DOWNLOADS.md).
+The SDK runs without an engine through its standalone C# interface. The Unity integration is optional. Download the SDK and games directly. No sign-up or activation is required. Choose the game ZIPs ending in `-r3.zip`. Both now include `START HERE.txt` beside the executable with [Windows launch help](docs/DOWNLOADS.md#windows-first-launch). The SDK includes Bridge News. The game downloads demonstrate earlier builds and do not include the Bridge News scenario. The SDK has a new checksum. The two r3 player checksums are unchanged. Use the [current checksums](docs/DOWNLOADS.md).
+
+## Bridge News
+
+[Get the offline replay](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) or [run the sample](docs/NEWS.md) in C# or Unity. Watch a false report spread and see which listeners hear the correction. The replay is for local evaluation. [Schedule B](docs/legal/Materials.md) covers the C# sample.
 
 ## First LilThink build
 

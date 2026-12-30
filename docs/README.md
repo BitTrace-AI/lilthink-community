@@ -4,7 +4,7 @@
 
 [Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md)
 
-**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 5
+**LilThink 1.0.0** · Windows x64 · SDK `1.0.0` · Guide revision 6
 
 Start with [Millhaven’s baker](../showcases/millhaven/README.md). See how yesterday’s customers affect today’s price, then [give two sellers different histories](TWO-BAKERS.md) in a small C# program. Your game supplies choices, constraints and outcomes. LilThink keeps bounded personal state that you can save with the world.
 

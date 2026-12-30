@@ -34,7 +34,7 @@ Extract the complete ZIP into its own writable folder. Open `Millhaven.exe`. Sta
 
 **Try a change.** Save, then choose **Close road** and advance a day. Inspect **Deliveries**, stock and eligible offers. Relaunch, **Load** the same morning and advance without the closure. Compare results, including any ties. This changes the world and can affect several inputs. Use Fresh versus Now to isolate the quote's memory effect. The local slot is `MillhavenPersistence.save`. Keep older slots with their original player.
 
-**For developers.** This player includes the same five runtime DLLs as the 1.0.0 SDK. The game supplies its own world fields and checks that orders, shopkeepers and balances agree before accepting a load. LilThink restores the decision session with the declared data. [Run the smaller C# example](../../docs/DECISION-SAVE.md) to see where the two meet.
+**For developers.** This player uses an earlier runtime build. Leave its files together and use the [current SDK](../../docs/DOWNLOADS.md) for your own projects. The game supplies its own world fields and checks that orders, shopkeepers and balances agree before accepting a load. LilThink restores the decision session with the declared data. [Run the smaller C# example](../../docs/DECISION-SAVE.md) to see where the two meet.
 
 ## Take it into your game
 

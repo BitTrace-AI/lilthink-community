@@ -4,6 +4,8 @@
 
 ## Try Bridge News
 
+**Without installing the SDK.** [Download the offline replay](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) and compare its [checksum](DOWNLOADS.md). Open the saved HTML file in a browser. Start at 07:40, turn gossip off and watch Kit change plans. The replay uses recorded SDK results. The examples below run the simulation.
+
 [Schedule B](legal/Materials.md) covers the Bridge News C# sample alongside Shop and Two Markets. You can also run the optional HTML replay locally as supplied for evaluation. Its presentation and artwork are separate from the C# sample.
 
 **Unity 6.3 Mono.** Install the [local Unity package](UNITY.md). In Package Manager import **Bridge News**, add the BridgeNews component to an empty GameObject and press Play. The Console prints five checkpoints. Toggle gossip, radio correction, television or skepticism and replay the same morning.

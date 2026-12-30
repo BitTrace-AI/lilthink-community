@@ -35,7 +35,7 @@ Unity chooses 16 direct witnesses, connects 16 one-hop radio listeners, filters 
 
 **Back to city** restores your original city. The guided branch stays in memory. To try persistence, return to the main game, trigger **Crowd**, select **Save** during the response, close, reopen and select **Load**. Use a separate extraction for a new slot. See `PLAY.txt` for controls.
 
-Alderwick tracks 100,000 persistent identities. Only a subset is drawn or simulated in street detail. The 32-person incident illustrates a decision loop. It provides no frame-rate guarantee for another game. Use the linked current guides for new integrations. Leave the player's embedded runtime intact.
+Alderwick tracks 100,000 persistent identities. Only a subset is drawn or simulated in street detail. The 32-person incident illustrates a decision loop. It provides no frame-rate guarantee for another game. Use the linked current guides for new integrations. This player uses an earlier runtime build. Leave its files together and use the [current SDK](../../docs/DOWNLOADS.md) for your own projects.
 
 
 [Showcase player license](../../docs/legal/Players.md)

@@ -8,33 +8,36 @@
 
 ## Download directly
 
-No account, email request, invoice or activation is required. Choose a ZIP below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the SDK ZIP for Bridge News and all development work.
+No account, email request, invoice or activation is required. Choose a ZIP or the offline HTML replay below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the SDK ZIP for Bridge News and all development work.
 
 Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [example rights](legal/Materials.md) before installing or using the SDK. Read the [free player license](legal/Players.md) before playing. By installing or using the applicable software you agree to its terms. If you disagree or lack authority, do not use it.
 
 | I want to | File | Open after extraction |
 | --- | --- | --- |
 | Build with LilThink | [Download LilThink-1.0.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/LilThink-1.0.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
+| Explore Bridge News | [Download Bridge-News.html](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) | Open the saved file in a browser. Compare four neighbors across 16 recorded scenarios. See [example permissions](legal/Materials.md). |
 | See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
 | Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |
 
 ## Verify before opening
 
-Compare the entire SHA-256 with the corresponding release value. In Windows PowerShell, from the folder containing your chosen ZIP, run the matching command. This is an optional way to calculate a hash. No shell is needed to launch a player.
+Compare the entire SHA-256 with the corresponding release value. In Windows PowerShell, from the folder containing your chosen download, run the matching command. This is an optional way to calculate a hash. No shell is needed to launch a player.
 
 ~~~powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\LilThink-1.0.0-Win64.zip | Select-Object -ExpandProperty Hash
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Bridge-News.html | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip | Select-Object -ExpandProperty Hash
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip | Select-Object -ExpandProperty Hash
 ~~~
 
 ~~~text
-0EF27BF38C0DB9F33ADE63FEE1403230407D408AA1D385B8B3BB216971ADF6B1  LilThink-1.0.0-Win64.zip
+F1959A3010AC91F3871C7C09FB5733DBAB5E7FE962F5F90F322607D842DA4D58  LilThink-1.0.0-Win64.zip
+B5AE528C56235F7894885FE51953725315FFD64DA65C58BB5DEE131BC640B5EA  Bridge-News.html
 64A378194A56BD58B76ADFE5EE53787A32BACA3D35FB1EB383CD3EA8054A4B6C  Alderwick-0.8.2-LilThink-1.0.0-Win64-r3.zip
 9044539E1153606A1BF798FB050D33BA6C62CF506C7744CCD7F61BD9108382B0  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r3.zip
 ~~~
 
-The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `6DE85AACF32D15DAB0759DBD88054C4D1C1447B4CCC3FA805A507A191E39AB45`. The developer guides check it before use.
+The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `98045E1B7CB79B9C36B42AC9A3B57E3F13A377E460C1D8B6DFEAEF47A4808410`. The developer guides check it before use.
 
 Obtain the expected hash from a trusted BitTrace channel. If the source is uncertain or even one digit differs, stop and [request help](../SUPPORT.md). A matching hash confirms file integrity against that reference. It cannot authenticate a publisher or guarantee safety.
 
