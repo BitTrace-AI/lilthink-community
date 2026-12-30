@@ -1,0 +1,5 @@
+# Checksum-covered inputs must match the distribution, including line endings.
+notices/* -text
+legal/* -text
+SHIPPING.md -text
+CHECKPOINTS.md -text

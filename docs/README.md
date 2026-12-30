@@ -1,5 +1,7 @@
 # BitTrace LilThink
 
+**Using .NET 10, Godot 4.8 .NET or Linux x64?** Follow the [1.2.0 portable starter guide](portable/README.md) and its [runtime schedule](portable/legal/Runtime.md). The instructions below cover the Windows 1.1.0 SDK for Unity and .NET Framework.
+
 [Community home](../README.md) · [Start or continue](GETTING_STARTED.md) · [Choose a download](DOWNLOADS.md) · [Example source](../examples/README.md) · [Licensing](../TERMS.md)
 
 [Host responsibilities](HOST.md) · [Standalone C#](STANDALONE.md) · [Unity](UNITY.md) · [Windows IL2CPP](IL2CPP.md)

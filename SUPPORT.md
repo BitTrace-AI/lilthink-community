@@ -50,7 +50,7 @@ For terms or unusual uses, contact [orders@bittrace.ai](mailto:orders@bittrace.a
 ## First checks
 
 - **Player will not start** — verify the exact archive and extract it completely into its own writable folder. Keep the executable, game data and DLLs together. Follow [Windows first launch](docs/DOWNLOADS.md#windows-first-launch) for an unrecognized app. For a block, stop and report the exact warning and filename privately.
-- **SDK will not load** — confirm Windows x64, the [tested backend and prerequisites](docs/BETA.md) and the inner tarball digest. Try the supplied sample before changing engine settings.
+- **SDK will not load** — for [1.2.0](docs/portable/README.md) check the runtime ID, local feed and the four matching native plug-ins. For 1.1.0 confirm Windows x64, the [tested backend and prerequisites](docs/BETA.md) and the inner tarball digest. Try the supplied sample before changing engine settings.
 - **Unexpected decision** — compare actor ID, available options, restrictions, scores, prior outcomes and the actual selection. Separate a blocked option from a lower-ranked one.
 - **Resume differs** — check plan, version, tick and matching host state. Avoid posting twice or reissuing an unfinished trip. Preserve the known-good slot.
 
@@ -58,7 +58,7 @@ For terms or unusual uses, contact [orders@bittrace.ai](mailto:orders@bittrace.a
 
 ~~~text
 Kit or player version and ZIP checksum
-Windows version, backend and tools
+Operating system, architecture, backend and tools
 Smallest synthetic scenario and steps
 Expected outcome and observed outcome
 Control run and restart result

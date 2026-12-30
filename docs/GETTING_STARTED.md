@@ -1,5 +1,7 @@
 # Get started with LilThink
 
+**Using .NET 10, Godot 4.8 .NET or Linux x64?** Follow the [1.2.0 portable starter guide](portable/README.md) and its [runtime schedule](portable/legal/Runtime.md). The instructions below cover the Windows 1.1.0 SDK for Unity and .NET Framework.
+
 [Home](../README.md) · [Package selection](DOWNLOADS.md) · [SDK index](README.md)
 
 Read [where LilThink fits](HOST.md). Start with [Shop in standalone C#](STANDALONE.md) or skip to [Unity setup](UNITY.md). For either path, [download the free development kit](DOWNLOADS.md).

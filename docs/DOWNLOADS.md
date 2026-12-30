@@ -4,19 +4,23 @@
 
 ## Choose a file
 
-**Windows x64 · unsigned release.** The games are portable. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. Install all five original SDK libraries for development. Unity IL2CPP embeds the managed code in the game. No installer or administrator access is needed for normal play. For the SDK, use the separate Unity or standalone instructions. This release lists only verified Windows packages. A Linux installation would require a compatible Linux build.
+**[Linux, Godot 4.8 and modern .NET · 1.2.0](portable/README.md)** · Choose a starter, check the three archive hashes and follow the portable licensing and shipping instructions. Each kit includes the same NuGet package.
+
+## Windows SDK 1.1.0 and showcase downloads
+
+**Windows x64 · unsigned release.** The games are portable. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. Install all five original SDK libraries for development. Unity IL2CPP embeds the managed code in the game. No installer or administrator access is needed for normal play. For the SDK, use the separate Unity or standalone instructions. These Windows instructions cover Unity and .NET Framework.
 
 **Shipping your own game?** Read [Signing and shipping](SIGNING.md) for publisher responsibilities and DLL verification.
 
-## Download directly
+## Download Windows files directly
 
-No account, email request, invoice or activation is required. Choose a ZIP or the offline HTML replay below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the SDK ZIP for Bridge News and all development work.
+No account, email request, invoice or activation is required. Choose a ZIP or the offline HTML replay below. The repository's source archive contains guides and examples only. The showcase games are separate builds. Use the Windows SDK ZIP for Bridge News and Windows Unity or .NET Framework development.
 
 Read the [game terms](legal/Game.md), [runtime schedule](legal/Runtime.md) and [example rights](legal/Materials.md) before installing or using the SDK. Read the [free player license](legal/Players.md) before playing. By installing or using the applicable software you agree to its terms. If you disagree or lack authority, do not use it.
 
 | I want to | File | Open after extraction |
 | --- | --- | --- |
-| Build with LilThink | [Download LilThink-1.1.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.1.0/LilThink-1.1.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
+| Windows Unity or .NET Framework | [Download LilThink-1.1.0-Win64.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.1.0/LilThink-1.1.0-Win64.zip) | `README.md`, then [standalone C#](STANDALONE.md) or [Unity](UNITY.md) |
 | Explore Bridge News | [Download Bridge-News.html](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) | Open the saved file in a browser. Compare four neighbors across 16 recorded scenarios. See [example permissions](legal/Materials.md). |
 | See a city respond | [Download Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip) | `Alderwick.exe` → [See LilThink in action](../showcases/alderwick/README.md) |
 | Watch shopkeepers learn | [Download Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) | `Millhaven.exe` → [Shop prices](../showcases/millhaven/README.md) |

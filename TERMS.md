@@ -1,11 +1,13 @@
 # LilThink game licensing
 
+**Choose the terms for your SDK.** Linux, Godot and modern .NET use the [1.2.0 game terms](docs/portable/legal/Game.md), [runtime schedule](docs/portable/legal/Runtime.md) and [example permissions](docs/portable/legal/Materials.md). The same pricing and title rules apply. The Windows 1.1.0 links below are for the separate Unity and .NET Framework kit. Keep the terms supplied with each version.
+
 [Home](README.md) · [Game terms](docs/legal/Game.md) · [Runtime list](docs/legal/Runtime.md) · [Example rights](docs/legal/Materials.md) · [Showcase players](docs/legal/Players.md)
 
-**Terms 1.1 · 30 December 2026**  
-Download and develop privately for free. By installing or using the SDK you agree to the [game terms](docs/legal/Game.md). No registration or activation is required. Use the SDK and examples to build your own games. The license follows the title across supported platforms and engines. Engine and platform fees are separate.
+**Windows 1.1 terms and shared pricing · 30 December 2026**
+Download and develop privately for free. By installing or using the Windows 1.1.0 SDK you agree to the [game terms](docs/legal/Game.md). No registration or activation is required. Use the SDK and examples to build your own games. The license follows the title across supported platforms and engines. Engine and platform fees are separate.
 
-BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign the separately shipped DLLs for your integrated game (five for standalone or Mono, four native DLLs for IL2CPP). [Check the originals and verify your release](docs/SIGNING.md).
+BitTrace supplies the SDK unsigned. As the game licensee, you handle release testing, any required certificates, signing, certification and storefront submissions. [Windows 1.1.0 schedule A](docs/legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign the separately shipped DLLs for your integrated game (five for standalone or Mono, four native DLLs for IL2CPP). [Check the originals and verify your release](docs/SIGNING.md).
 
 ## What does a game cost?
 

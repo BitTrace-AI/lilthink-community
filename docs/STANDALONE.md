@@ -1,5 +1,7 @@
 # Standalone C# quickstart · Shop
 
+**Using .NET 10, Godot 4.8 .NET or Linux x64?** Follow the [1.2.0 portable starter guide](portable/README.md) and its [runtime schedule](portable/legal/Runtime.md). The instructions below cover the Windows 1.1.0 SDK for Unity and .NET Framework.
+
 [Download and verify the SDK](DOWNLOADS.md) first. Run commands from the extracted SDK folder. [Upgrading a project](COMPILED.md) requires all five matching DLLs.
 
 [Guide index](README.md) · [Unity alternative](UNITY.md) · [Decision sessions](DECISION-SESSION.md)

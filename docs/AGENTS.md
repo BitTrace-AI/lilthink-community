@@ -1,5 +1,7 @@
 # Integrate LilThink into this project
 
+**Using .NET 10, Godot 4.8 .NET or Linux x64?** Follow the [1.2.0 portable starter guide](portable/README.md) and its [runtime schedule](portable/legal/Runtime.md). The instructions below cover the Windows 1.1.0 SDK for Unity and .NET Framework.
+
 [Host responsibilities](HOST.md) · [Start without Unity](STANDALONE.md) · [Search community answers](../SUPPORT.md#search-with-a-coding-agent)
 
 Use `com.bittrace.lilthink@1.1.0` and `BitTrace.LilThink`. Recompile older integrations. Keep game IDs, save fields and schema tags unchanged. Never combine DLLs from different builds.

@@ -4,13 +4,13 @@
 
 LilThink is a small, offline AI brain for game characters. Your game gives an NPC choices and reports what happened. LilThink keeps that character’s experience, so yesterday’s sale can change tomorrow’s price, even after the player saves and quits.
 
-**Start with ordinary C#.** The SDK supports standalone C# and Unity 6.3 LTS with Mono or IL2CPP on Windows x64. Your game owns the world, rules and rendering. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. Install all five original SDK libraries for development. Unity IL2CPP embeds the managed code in the game.
+**Start with ordinary C#.** Choose [Linux, Godot 4.8 or modern .NET](docs/portable/README.md) for LilThink 1.2.0 on Windows or Linux x64. Choose the Windows 1.1.0 SDK for Unity 6.3 LTS with Mono or IL2CPP or for .NET Framework 4.8. Your game owns the world, rules and rendering. Alderwick and Millhaven are self-contained showcases with earlier LilThink 1.0.0 runtime builds. Install all five original SDK libraries for development. Unity IL2CPP embeds the managed code in the game.
 
-[**Run without Unity**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [IL2CPP builds](docs/IL2CPP.md) · [Downloads and hashes](docs/DOWNLOADS.md) · [Community discussions](https://github.com/BitTrace-AI/lilthink-community/discussions)
+[**Windows Framework sample**](docs/STANDALONE.md) · [**Give this to a coding agent**](AGENTS.md) · [Integration guide](docs/HOST.md) · [Unity setup](docs/UNITY.md) · [IL2CPP builds](docs/IL2CPP.md) · [Downloads and hashes](docs/DOWNLOADS.md) · [Community discussions](https://github.com/BitTrace-AI/lilthink-community/discussions)
 
-[**Try Bridge News offline**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) · [**Download the SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.1.0/LilThink-1.1.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip)
+[**Try Bridge News offline**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Bridge-News.html) · [**Windows 1.1.0 SDK**](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.1.0/LilThink-1.1.0-Win64.zip) · [Play Millhaven](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip) · [Play Alderwick](https://github.com/BitTrace-AI/lilthink-community/releases/download/v1.0.0/Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip)
 
-Free to try. No sign-up or activation. Review the [SDK terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [ZIP checksums](docs/DOWNLOADS.md#verify-before-opening) and [how to run the games on Windows](docs/DOWNLOADS.md#windows-first-launch) for these unsigned ZIPs.
+Free to try. No sign-up or activation. Review the [portable terms](docs/portable/legal/Game.md), [Windows 1.1.0 terms](docs/legal/Game.md) or [player license](docs/legal/Players.md) before use. Use the [ZIP checksums](docs/DOWNLOADS.md#verify-before-opening) and [how to run the games on Windows](docs/DOWNLOADS.md#windows-first-launch) for these unsigned ZIPs.
 
 **Start in Millhaven.** Cora the baker sold bread to every eligible customer yesterday. Today she asks **1p**. With the same stock and goals but no memory of those sales, she would ask **2p**.
 
@@ -62,16 +62,18 @@ Rio froze the first time a crowd gathered. When it happens again, Rio **flees**.
 
 | Start here | What you need | What you can verify |
 | --- | --- | --- |
+| [Mara's Bakery](docs/portable/README.md) | .NET 10 on Windows or glibc Linux x64, optionally Godot 4.8 .NET | Compare tomorrow's price with and without memory after a restart. |
 | [Standalone Shop](docs/STANDALONE.md) | Windows x64, .NET Framework 4.8, C# 8 compiler and PowerShell 7 for the walkthrough | A delivery survives a process restart. No Unity installation is required. |
 | [Bridge News](docs/NEWS.md) | Standalone C# or Unity 6.3 LTS with Mono or IL2CPP on Windows x64 | Follow one bridge closure through gossip, radio and two TV stations. Compare who changes route when the correction arrives. |
 | [Two Markets](docs/UNITY.md) | Unity 6.3 LTS with Mono or IL2CPP on Windows x64 | Two residents form different habits after the same shortage. |
 | [Play the showcases](docs/DOWNLOADS.md) | A Windows x64 PC with compatible graphics | Play the compiled games without installing the Unity editor, a compiler or a shell. |
 
-The showcases are self-contained. Use the five matching files from the SDK for your own integration. The supported API is C#. Godot, Unreal, Linux and other targets are unverified. See [where LilThink fits](docs/HOST.md) before planning an integration.
+The showcases are self-contained. Use the five matching files from the SDK for your own integration. The supported API is C#. Godot uses the .NET editor. Unreal and additional platforms remain unverified. See [where LilThink fits](docs/HOST.md) before planning an integration.
 
 ## Try one decision in your game
 
-- **Standalone C#** · [Run Shop](docs/STANDALONE.md) and finish a pending delivery in a second process.
+- **.NET 10 or Godot** · [Save and reload a bakery](docs/portable/README.md).
+- **Windows Framework** · [Run Shop](docs/STANDALONE.md) and finish a pending delivery in a second process.
 - **Unity** · [Import Two Markets](docs/UNITY.md) and follow Sarah and Eli through the same shortage.
 - **Coding agent** · [Use these instructions](AGENTS.md) with the prompt below.
 

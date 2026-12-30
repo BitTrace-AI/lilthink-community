@@ -1,8 +1,10 @@
 # Start here with LilThink
 
+For Linux x64, Godot 4.8 .NET and modern .NET 10, use the [1.2.0 portable guide](docs/portable/README.md) and the matching archive and terms. Verify Mara's Bakery in two processes and check the [notice procedure](docs/portable/SHIPPING.md). The Windows 1.1.0 tarball instructions below apply to Unity or .NET Framework.
+
 Start with the [host boundary](docs/HOST.md). Use [standalone C#](docs/STANDALONE.md) to verify one decision before connecting an engine. Use [Unity](docs/UNITY.md) when the target is Unity Mono or [Windows IL2CPP](docs/IL2CPP.md). Never claim support for another backend from the C# language alone.
 
-Target `com.bittrace.lilthink@1.1.0` for new Windows x64 integrations. For new save slots, start with [SaveGame and DecisionSave](docs/DECISION-SAVE.md). Preserve existing session-only slots. Test a fresh process, a damaged copy and recovery of the last good record.
+Target `com.bittrace.lilthink@1.1.0` for Windows Unity and .NET Framework integrations. For new save slots, start with [SaveGame and DecisionSave](docs/DECISION-SAVE.md). Preserve existing session-only slots. Test a fresh process, a damaged copy and recovery of the last good record.
 
 Help the developer verify one character decision in their own game. Read [the getting started guide](docs/GETTING_STARTED.md) and [the SDK integration instructions](docs/AGENTS.md). Use only the verified [SDK download](docs/DOWNLOADS.md). This repository contains guides and example source. It cannot substitute for the SDK.
 

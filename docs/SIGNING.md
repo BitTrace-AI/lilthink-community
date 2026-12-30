@@ -1,5 +1,7 @@
 # Signing and shipping a Windows game
 
+**Using .NET 10, Godot 4.8 .NET or Linux x64?** Follow the [1.2.0 portable starter guide](portable/README.md) and its [runtime schedule](portable/legal/Runtime.md). The instructions below cover the Windows 1.1.0 SDK for Unity and .NET Framework.
+
 **Who handles release?** You do, as the developer or publisher responsible for the title. BitTrace supplies an unsigned development kit. LilThink requires no signing certificate. Check your team's trust policy before installation and each distribution channel's rules before release. Arrange any required credentials, signing, testing, submissions and certification for your game. If policy blocks unsigned inputs, stop and consult your release team. Keep security controls enabled.
 
 [Schedule A](legal/Runtime.md#publisher-signing) permits you or your authorized publisher to sign staged copies of the listed DLLs shipped separately with the game (five for standalone or Mono, four native DLLs for IL2CPP) for an authorized integrated build. Signing the game executable or installer does not sign the DLLs inside it. Signing does not expand your [game license](legal/Game.md), identify BitTrace as the publisher or guarantee storefront acceptance.

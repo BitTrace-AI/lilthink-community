@@ -1,3 +1,15 @@
+# LilThink 1.2.0 for Linux, Godot and modern .NET
+
+[Choose a starter and verify its SHA-256](docs/portable/README.md) · [Game terms](docs/portable/legal/Game.md) · [Shipping](docs/portable/SHIPPING.md)
+
+The three downloads share one local C# package. Start with a small bakery, save a character’s experience and compare a fresh quote after reopening the game. The checkpoint guide covers matching the game and news when they use separate files.
+
+- Linux x64 standalone and modern .NET applications use .NET 10. The modern kit includes an optional .NET Standard 2.1 example.
+- Godot 4.8 stable .NET includes a C# project and presets for Windows and Linux desktop and a Linux dedicated server.
+- Linux testing used Ubuntu 24.04 x64 in WSL2. Physical Steam Deck controls, graphics and suspend or resume have not been qualified.
+
+Choose the matching SDK and keep its files together. Windows Unity and .NET Framework integrations continue to use 1.1.0. Keep existing saves backed up and test migration on a copy before changing a live project.
+
 # LilThink 1.1.0 for Windows x64
 
 [Get the SDK](docs/DOWNLOADS.md) · [Unity quickstart](docs/UNITY.md) · [Standalone C#](docs/STANDALONE.md)
