@@ -14,7 +14,7 @@ To explore how news travels, import **Bridge News** from the same Samples tab. F
 
 ~~~powershell
 $archive = 'com.bittrace.lilthink-1.0.0.tgz'
-$expected = '7069A662EA4B9242361FF5A62FEF4C4E7117C0D5F9D76D65FB5C1F80CC96AD82'
+$expected = '48517A30930C251507A4382F454D2F433194072D3DB8D79B5617A13998FB3CFC'
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $archive).Hash -ne $expected) {
     throw 'SDK hash mismatch. Stop and obtain a verified copy.'
 }

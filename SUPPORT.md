@@ -45,7 +45,7 @@ For setup questions use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=L
 
 ## Licensing questions
 
-For terms or unusual uses, contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20license). [Request an invoice or Enterprise quote](https://bittrace.ai/lilthink/#invoice). For billing help contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Keep private financial information out of issues.
+For terms or unusual uses, contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20license). [Request an invoice or Enterprise quote](mailto:orders@bittrace.ai?subject=LilThink%20licensing). For billing help contact [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Keep private financial information out of issues.
 
 ## First checks
 

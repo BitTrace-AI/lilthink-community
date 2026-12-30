@@ -89,8 +89,8 @@ Did your shopkeeper change prices after a slow day? Share the choices, what happ
 
 Private game development is free for teams of any size. Use your group’s worldwide gross revenue plus qualifying funding for the 12 months before the first release containing LilThink or covered example code. Public demos, open tests and early access count. If your game already shipped, use the first release that includes either. Under $200,000, an Indie title can ship free. Professional costs $995 per title and Studio costs $2,995. Enterprise terms are negotiated. No royalties, seat fees or per-NPC charges.
 
-[Find your tier](TERMS.md) · [License](LICENSE.md) · [Request an invoice or quote](https://bittrace.ai/lilthink/#invoice)
+[Find your tier](TERMS.md) · [License](LICENSE.md) · [Request an invoice or quote](mailto:orders@bittrace.ai?subject=LilThink%20licensing)
 
-This repository contains documentation, screenshots and two editable examples. The proprietary SDK and players are separate, unsigned downloads. Request a license through the BitTrace website only when your title needs a paid tier. Payment of a Professional or Studio invoice covers that title.
+This repository contains documentation, screenshots and two editable examples. The proprietary SDK and players are separate, unsigned downloads. For paid tiers, request an invoice or quote from [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20licensing). Payment of a Professional or Studio invoice covers that title.
 
 [Release notes](RELEASES.md) · [All guides](docs/README.md) · [Support](SUPPORT.md) · [Report a security concern](SECURITY.md)

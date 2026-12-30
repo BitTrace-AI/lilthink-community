@@ -33,13 +33,13 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Millhaven-Persistence-0.12.1-LilTh
 ~~~
 
 ~~~text
-6CE7A535898F8AD83D0098B4BDBD5A9206C28EBC604BFBB58B3E65F754893B74  LilThink-1.0.0-Win64.zip
-82006389349458E98CCB9BEFBE325D56C11199E85235EC35299F24089822FCA9  Bridge-News.html
+6771AC173643382D4927D70A47EE414E979B9BE22D0E3907401246DD56697E0D  LilThink-1.0.0-Win64.zip
+AA46275412F59A4D7CA99D632A3477C3B42181D92DC9DF9FEC195706052E4A29  Bridge-News.html
 9F2771C2083852933A2BBBBBA3B0DD8A33ADDF0D8E23E411C94464365E49C303  Alderwick-0.8.2-LilThink-1.0.0-Win64-r4.zip
 768D4C7CDEC3692F62D23BE2DCE9421FEE1AA60399EBE69CDF6BA2E47D5A759A  Millhaven-Persistence-0.12.1-LilThink-1.0.0-Win64-r4.zip
 ~~~
 
-The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `7069A662EA4B9242361FF5A62FEF4C4E7117C0D5F9D76D65FB5C1F80CC96AD82`. The developer guides check it before use.
+The inner SDK `com.bittrace.lilthink-1.0.0.tgz` has a different SHA-256, `48517A30930C251507A4382F454D2F433194072D3DB8D79B5617A13998FB3CFC`. The developer guides check it before use.
 
 Obtain the expected hash from a trusted BitTrace channel. If the source is uncertain or even one digit differs, stop and [request help](../SUPPORT.md). A matching hash confirms file integrity against that reference. It cannot authenticate a publisher or guarantee safety.
 

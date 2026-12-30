@@ -45,9 +45,9 @@ Under the game terms, you may adapt the Community examples Route.cs and Checkpoi
 
 **Indie** · Keep a dated record of the title, eligibility calculation, release date and covered version. No order, payment or email is needed.
 
-**Professional and Studio** · [Request a LilThink invoice](https://bittrace.ai/lilthink/#invoice) with the game title, licensee, tier and billing details. BitTrace emails the invoice. Payment grants the license for that game. Keep the paid invoice with your title records and complete payment before release. There is no activation key or second download.
+**Professional and Studio** · [Request a LilThink invoice](mailto:orders@bittrace.ai?subject=LilThink%20licensing) with the game title, licensee, tier and billing details. BitTrace emails the invoice. Payment grants the license for that game. Keep the paid invoice with your title records and complete payment before release. There is no activation key or second download.
 
-**Enterprise** · [Request a quote](https://bittrace.ai/lilthink/#invoice) and complete the written order before release.
+**Enterprise** · [Request a quote](mailto:orders@bittrace.ai?subject=LilThink%20licensing) and complete the written order before release.
 
 For billing help, invoice corrections or later SDK update inquiries, use [orders@bittrace.ai](mailto:orders@bittrace.ai?subject=LilThink%20title). Never send financial records through GitHub.
 
